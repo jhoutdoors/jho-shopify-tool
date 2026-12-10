@@ -1,0 +1,716 @@
+{
+  "M101": {
+    "style_number": "M101",
+    "model_name": "AURA 2",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$175",
+      "Drop": "5 mm",
+      "Total Stack Height": "38 mm x 33 mm",
+      "Rubber Outsole": "3.5 mm (Heel) / 2.5 mm (Ball)",
+      "Midsole": "29.5 mm (Heel) / 25.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "10.6 oz / 303 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W101": {
+    "style_number": "W101",
+    "model_name": "AURA 2",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$175",
+      "Drop": "5 mm",
+      "Total Stack Height": "38 mm x 33 mm",
+      "Rubber Outsole": "3.5 mm (Heel) / 2.5 mm (Ball)",
+      "Midsole": "29.5 mm (Heel) / 25.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "8.7 oz / 247g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M091": {
+    "style_number": "M091",
+    "model_name": "ATMOS 2",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$170",
+      "Drop": "5 mm",
+      "Total Stack Height": "40 mm x 35 mm",
+      "Rubber Outsole": "3.5 mm (Heel) / 2.5 mm (Ball)",
+      "Midsole": "31.5 mm (Heel) / 27.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "9.9 oz / 281 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W091": {
+    "style_number": "W091",
+    "model_name": "ATMOS 2",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$170",
+      "Drop": "5 mm",
+      "Total Stack Height": "40 mm x 35 mm",
+      "Rubber Outsole": "3.5 mm (Heel) / 2.5 mm (Ball)",
+      "Midsole": "31.5 mm (Heel) / 27.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "8.0 oz / 227 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M087": {
+    "style_number": "M087",
+    "model_name": "PHANTOM 4",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$150",
+      "Drop": "5 mm",
+      "Total Stack Height": "35 mm x 30 mm",
+      "Rubber Outsole": "3 mm (Heel) / 2.5 mm (Ball)",
+      "Midsole": "27 mm (Heel) / 25.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "9.3 oz / 264 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W087": {
+    "style_number": "W087",
+    "model_name": "PHANTOM 4",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$150",
+      "Drop": "5 mm",
+      "Total Stack Height": "35 mm x 30 mm",
+      "Rubber Outsole": "3 mm (Heel) / 2.5 mm (Ball)",
+      "Midsole": "27 mm (Heel) / 25.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "7.6 oz / 215 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M090": {
+    "style_number": "M090",
+    "model_name": "PHANTOM 4 WP",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$165",
+      "Drop": "5 mm",
+      "Total Stack Height": "35 mm x 30 mm",
+      "Rubber Outsole": "3 mm (Heel) / 2.5 mm (Ball)",
+      "Midsole": "27 mm (Heel) / 25.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "10.3 oz / 292 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W090": {
+    "style_number": "W090",
+    "model_name": "PHANTOM 4 WP",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$165",
+      "Drop": "5 mm",
+      "Total Stack Height": "35 mm x 30 mm",
+      "Rubber Outsole": "3 mm (Heel) // 2.5 mm (Ball)",
+      "Midsole": "27 mm (Heel) // 25.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "8.5 oz / 241 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M096": {
+    "style_number": "M096",
+    "model_name": "ULTRAFLY 6",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$150",
+      "Drop": "5 mm",
+      "Total Stack Height": "32 mm x 27 mm",
+      "Rubber Outsole": "3 mm",
+      "Midsole": "24 mm (Heel) / 19 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "9.6 oz / 272 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W096": {
+    "style_number": "W096",
+    "model_name": "ULTRAFLY 6",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$150",
+      "Drop": "5 mm",
+      "Total Stack Height": "32 mm x 27 mm",
+      "Rubber Outsole": "3 mm",
+      "Midsole": "24 mm (Heel) / 19 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "7.5 oz / 212 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M094": {
+    "style_number": "M094",
+    "model_name": "MAGNIFLY 6",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$140",
+      "Drop": "0 mm",
+      "Total Stack Height": "26 mm",
+      "Rubber Outsole": "3 mm",
+      "Midsole": "18 mm",
+      "Footbed": "5 mm",
+      "Weight": "9.0 oz / 255 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W094": {
+    "style_number": "W094",
+    "model_name": "MAGNIFLY 6",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$140",
+      "Drop": "0 mm",
+      "Total Stack Height": "26 mm",
+      "Rubber Outsole": "3 mm",
+      "Midsole": "18 mm",
+      "Footbed": "5 mm",
+      "Weight": "7.3 oz / 207 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M086": {
+    "style_number": "M086",
+    "model_name": "FLI-LYTE 6",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$130",
+      "Drop": "3 mm",
+      "Total Stack Height": "23 mm x 20 mm",
+      "Rubber Outsole": "2.5 mm",
+      "Midsole": "15.5 mm (Heel) / 12.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "7.8 oz / 221 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W086": {
+    "style_number": "W086",
+    "model_name": "FLI-LYTE 6",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$130",
+      "Drop": "3 mm",
+      "Total Stack Height": "23 mm x 20 mm",
+      "Rubber Outsole": "2.5 mm",
+      "Midsole": "15.5 mm (Heel) / 12.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "6.5 oz / 184 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M093": {
+    "style_number": "M093",
+    "model_name": "ST - 6",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$125",
+      "Drop": "0 mm",
+      "Total Stack Height": "14 mm",
+      "Rubber Outsole": "3 mm",
+      "Midsole": "6 mm",
+      "Footbed": "5 mm",
+      "Weight": "6.6 oz / 187 g (M9)",
+      "Size Run": "7-13 + 14"
+    }
+  },
+  "W093": {
+    "style_number": "W093",
+    "model_name": "ST - 6",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$125",
+      "Drop": "0 mm",
+      "Total Stack Height": "14 mm",
+      "Rubber Outsole": "3 mm",
+      "Midsole": "6 mm",
+      "Footbed": "5 mm",
+      "Weight": "5.2 oz / 148 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M102": {
+    "style_number": "M102",
+    "model_name": "SPECTER 3",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$170",
+      "Drop": "5 mm",
+      "Total Stack Height": "39 mm x 34 mm",
+      "Rubber Outsole": "3 mm (Heel) / 2.5 mm (Ball)",
+      "Midsole": "33 mm (Heel) / 28.5 mm (Ball)",
+      "Footbed": "3 mm",
+      "Weight": "7.7 oz / 220 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W102": {
+    "style_number": "W102",
+    "model_name": "SPECTER 3",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$170",
+      "Drop": "5 mm",
+      "Total Stack Height": "39 mm x 34 mm",
+      "Rubber Outsole": "3 mm (Heel) / 2.5 mm (Ball)",
+      "Midsole": "33 mm (Heel) / 28.5 mm (Ball)",
+      "Footbed": "3 mm",
+      "Weight": "6.3 oz / 180 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M079": {
+    "style_number": "M079",
+    "model_name": "CYCLONE 3",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$155",
+      "Drop": "5 mm",
+      "Total Stack Height": "28 mm x 23 mm",
+      "Rubber Outsole": "2 mm",
+      "Midsole": "21 mm (Heel) / 16 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "6.9 oz / 196 g (M9)",
+      "Size Run": "8-13"
+    }
+  },
+  "W079": {
+    "style_number": "W079",
+    "model_name": "CYCLONE 3",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$155",
+      "Drop": "5 mm",
+      "Total Stack Height": "28 mm x 23 mm",
+      "Rubber Outsole": "2 mm",
+      "Midsole": "21 mm (Heel) / 16 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "5.5 oz / 155 g (W7)",
+      "Size Run": "6-11"
+    }
+  },
+  "M103": {
+    "style_number": "M103",
+    "model_name": "ULTRAVENTURE 5",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$155",
+      "Drop": "5 mm",
+      "Total Stack Height": "35 mm x 30 mm",
+      "Rubber Outsole": "5 mm",
+      "Midsole": "25 mm (Heel) / 20 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "10.7 oz / 304 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W103": {
+    "style_number": "W103",
+    "model_name": "ULTRAVENTURE 5",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$155",
+      "Drop": "5 mm",
+      "Total Stack Height": "35 mm x 30 mm",
+      "Rubber Outsole": "5 mm",
+      "Midsole": "25 mm (Heel) / 20 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "8.7 oz / 247 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M104": {
+    "style_number": "M104",
+    "model_name": "ULTRAVENTURE 5 GTX",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$180",
+      "Drop": "5 mm",
+      "Total Stack Height": "35 mm x 30 mm",
+      "Rubber Outsole": "5 mm",
+      "Midsole": "25 mm (Heel) / 20 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "11.1 oz / 317 g (M9)",
+      "Size Run": "7-13 +14, 15"
+    }
+  },
+  "W104": {
+    "style_number": "W104",
+    "model_name": "ULTRAVENTURE 5 GTX",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$180",
+      "Drop": "5 mm",
+      "Total Stack Height": "35 mm x 30 mm",
+      "Rubber Outsole": "5 mm",
+      "Midsole": "25 mm (Heel) / 20 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "9.0 oz / 255 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M105": {
+    "style_number": "M105",
+    "model_name": "TERRAVENTURE 5 GTX",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$175",
+      "Drop": "3 mm",
+      "Total Stack Height": "25 mm x 22 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "14 mm (Heel) / 11 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "10.7 oz / 304 g (M9)",
+      "Size Run": "7-13 +14, 15"
+    }
+  },
+  "W105": {
+    "style_number": "W105",
+    "model_name": "TERRAVENTURE 5 GTX",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$175",
+      "Drop": "3 mm",
+      "Total Stack Height": "25 mm x 22 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "14 mm (Heel) / 11 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "8.9 oz / 254 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M088": {
+    "style_number": "M088",
+    "model_name": "VISTA",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$175",
+      "Drop": "5 mm",
+      "Total Stack Height": "38 mm x 33 mm",
+      "Rubber Outsole": "5.5 mm",
+      "Midsole": "27.5 mm (Heel) / 22.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "10.9 oz / 310 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W088": {
+    "style_number": "W088",
+    "model_name": "VISTA",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$175",
+      "Drop": "5 mm",
+      "Total Stack Height": "38 mm x 33 mm",
+      "Rubber Outsole": "5.5 mm",
+      "Midsole": "27.5 mm (Heel) / 22.5 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "9.0 oz / 256 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M089": {
+    "style_number": "M089",
+    "model_name": "MTN RACER 4",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$155",
+      "Drop": "5 mm",
+      "Total Stack Height": "33 mm x 28 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "22 mm (Heel) / 17 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "10.4 oz / 295 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W089": {
+    "style_number": "W089",
+    "model_name": "MTN RACER 4",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$155",
+      "Drop": "5 mm",
+      "Total Stack Height": "33 mm x 28 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "22 mm (Heel) / 17 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "8.5 oz / 241 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M097": {
+    "style_number": "M097",
+    "model_name": "PURSUIT 3",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$155",
+      "Drop": "0 mm",
+      "Total Stack Height": "28 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "17 mm",
+      "Footbed": "5 mm",
+      "Weight": "10.6 oz / 302 g (M9)",
+      "Size Run": "7-13 +14, 15"
+    }
+  },
+  "W097": {
+    "style_number": "W097",
+    "model_name": "PURSUIT 3",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$155",
+      "Drop": "0 mm",
+      "Total Stack Height": "28 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "17 mm",
+      "Footbed": "5 mm",
+      "Weight": "8.6 oz / 244 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M092": {
+    "style_number": "M092",
+    "model_name": "TERRAVENTURE 5",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$145",
+      "Drop": "3 mm",
+      "Total Stack Height": "25 mm x 22 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "14 mm (Heel) / 11 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "10.3 oz / 291 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W092": {
+    "style_number": "W092",
+    "model_name": "TERRAVENTURE 5",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$145",
+      "Drop": "3 mm",
+      "Total Stack Height": "25 mm x 22 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "14 mm (Heel) / 11 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "8.4 oz / 238 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M095": {
+    "style_number": "M095",
+    "model_name": "CONNECT",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$130",
+      "Drop": "0 mm",
+      "Total Stack Height": "10.5 mm",
+      "Rubber Outsole": "4 mm",
+      "Midsole": "N/A (1.5 mm Strobel Board)",
+      "Footbed": "5 mm",
+      "Weight": "8.2 oz / 232 g (M9)",
+      "Size Run": "7-13 + 14, 15"
+    }
+  },
+  "W095": {
+    "style_number": "W095",
+    "model_name": "CONNECT",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$130",
+      "Drop": "0 mm",
+      "Total Stack Height": "10.5 mm",
+      "Rubber Outsole": "4 mm",
+      "Midsole": "N/A (1.5 mm Strobel Board)",
+      "Footbed": "5 mm",
+      "Weight": "7.0 oz / 196 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M107": {
+    "style_number": "M107",
+    "model_name": "TRAILVENTURE 3 GTX",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$220",
+      "Drop": "5 mm",
+      "Total Stack Height": "33 mm x 28 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "22 mm (Heel) / 17 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "15.3 oz / 434 g (M9)",
+      "Size Run": "7-13 +14, 15"
+    }
+  },
+  "W107": {
+    "style_number": "W107",
+    "model_name": "TRAILVENTURE 3 GTX",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$220",
+      "Drop": "5 mm",
+      "Total Stack Height": "33 mm x 28 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "22 mm (Heel) / 17 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "12.7 oz / 360 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M106": {
+    "style_number": "M106",
+    "model_name": "TRAVERSE 2",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$155",
+      "Drop": "5 mm",
+      "Total Stack Height": "30 mm x 25 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "19 mm (Heel) / 14 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "11.2 oz / 317 g (M9)",
+      "Size Run": "7-13 +14, 15"
+    }
+  },
+  "W106": {
+    "style_number": "W106",
+    "model_name": "TRAVERSE 2",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$155",
+      "Drop": "5 mm",
+      "Total Stack Height": "30 mm x 25 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "19 mm (Heel) / 14 mm (Ball)",
+      "Footbed": "5 mm",
+      "Weight": "9.2 oz / 261 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M062": {
+    "style_number": "M062",
+    "model_name": "REVIVE",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$125",
+      "Drop": "3 mm",
+      "Total Stack Height": "23 mm x 20 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "9 mm",
+      "Footbed": "8 mm (Heel) // 5 mm (Ball)",
+      "Weight": "7.8 mm / 221 g (M9)",
+      "Size Run": "7-13 +14, 15"
+    }
+  },
+  "W062": {
+    "style_number": "W062",
+    "model_name": "REVIVE",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$125",
+      "Drop": "3 mm",
+      "Total Stack Height": "23 mm x 20 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "9 mm",
+      "Footbed": "8 mm (Heel) // 5 mm (Ball)",
+      "Weight": "6.5 oz / 184 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M042": {
+    "style_number": "M042",
+    "model_name": "REKOVR 2",
+    "gender": "MEN'S",
+    "specs": {
+      "MSRP": "$125",
+      "Drop": "3 mm",
+      "Total Stack Height": "23 mm x 20 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "9 mm",
+      "Footbed": "8 mm (Heel) / 5 mm (Ball)",
+      "Weight": "8.0 oz / 227 g (M9)",
+      "Size Run": "7-13 +14, 15"
+    }
+  },
+  "W042": {
+    "style_number": "W042",
+    "model_name": "REKOVR 2",
+    "gender": "WOMEN'S",
+    "specs": {
+      "MSRP": "$125",
+      "Drop": "3 mm",
+      "Total Stack Height": "23 mm x 20 mm",
+      "Rubber Outsole": "6 mm",
+      "Midsole": "9 mm",
+      "Footbed": "8 mm (Heel) / 5 mm (Ball)",
+      "Weight": "6.5 oz / 184 g (W7)",
+      "Size Run": "6-11 + 12"
+    }
+  },
+  "M913": {
+    "style_number": "M913",
+    "model_name": "Performance Insole",
+    "gender": "MEN'S",
+    "specs": {
+      "Size Run": "7-13 + 14, 15",
+      "MSRP": "$20"
+    }
+  },
+  "W913": {
+    "style_number": "W913",
+    "model_name": "Performance Insole",
+    "gender": "WOMEN'S",
+    "specs": {
+      "Size Run": "6-11 + 12\n61",
+      "MSRP": "$20"
+    }
+  },
+  "M914": {
+    "style_number": "M914",
+    "model_name": "3D Wave Sense Insole",
+    "gender": "MEN'S",
+    "specs": {
+      "Size Run": "7-13 + 14, 15",
+      "MSRP": "$25"
+    }
+  },
+  "W914": {
+    "style_number": "W914",
+    "model_name": "3D Wave Sense Insole",
+    "gender": "WOMEN'S",
+    "specs": {
+      "Size Run": "6-11 + 12\n62",
+      "MSRP": "$25"
+    }
+  },
+  "M915": {
+    "style_number": "M915",
+    "model_name": "Fkt Insole",
+    "gender": "MEN'S",
+    "specs": {
+      "Size Run": "7-13 + 14, 15",
+      "MSRP": "$25"
+    }
+  },
+  "W915": {
+    "style_number": "W915",
+    "model_name": "Fkt Insole",
+    "gender": "WOMEN'S",
+    "specs": {
+      "Size Run": "6-11 + 12\n63",
+      "MSRP": "$25"
+    }
+  }
+}

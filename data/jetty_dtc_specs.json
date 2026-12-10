@@ -1,0 +1,60 @@
+{
+  "0826NAVI-M1304GRY": {
+    "style_number": "0826NAVI-M1304GRY",
+    "dtc_title": "Navigator Hoodie - Light Grey",
+    "specs": {
+      "Details 1": "Lightweight Micro-Terry Hoodie",
+      "Details 2": "Ultra Premium, Performance Feel",
+      "Details 3": "Relaxed Hood with Drawstring Closure",
+      "Details 4": "Kangaroo Front Pocket",
+      "Details 5": "Custom Jetty Labeling"
+    }
+  },
+  "0726OUTD-T1305NVY": {
+    "style_number": "0726OUTD-T1305NVY",
+    "dtc_title": "Tot Outdoor Element Crewneck - Navy",
+    "specs": {
+      "Details 1": "Fleece Crewneck Sweatshirts",
+      "Details 2": "Ribbed Cuffs and Waistband",
+      "Details 3": "Premium Ultra Soft Feel",
+      "Details 4": "Printed with Water-Based Discharge Ink",
+      "Details 5": "Designed & Printed in New Jersey / Jetty HQ"
+    }
+  },
+  "0726STAM-T1305NAT": {
+    "style_number": "0726STAM-T1305NAT",
+    "dtc_title": "Tot Stamps Crewneck - Natural",
+    "specs": {
+      "Details 1": "Fleece Crewneck Sweatshirts",
+      "Details 2": "Ribbed Cuffs and Waistband",
+      "Details 3": "Premium Ultra Soft Feel",
+      "Details 4": "Printed with Water-Based Discharge Ink",
+      "Details 5": "Designed & Printed in New Jersey / Jetty HQ"
+    }
+  },
+  "SDSURFC-A60045LTB": {
+    "style_number": "SDSURFC-A60045LTB",
+    "dtc_title": "Surf City Snapback - Light Blue",
+    "specs": {
+      "Feature": "6-Panel Unstructured Snapback",
+      "Feature 2": "80% Nylon, 20% Polyester",
+      "Feature 3": "Plastic Snap",
+      "Feature 4": "Sweat, Blood, and Stain Resistant",
+      "Feature 5": "Custom Embroidery",
+      "Feature 6": "Recycled Plastic Visor"
+    }
+  },
+  "0726TRAN-Y1305BLK": {
+    "style_number": "0726TRAN-Y1305BLK",
+    "dtc_title": "Grom Transition Crewneck - Black",
+    "specs": {
+      "Details 1": "Retail Fit Long Sleeve Tee",
+      "Details 2": "Pre-Shrunk",
+      "Details 3": "Unisex Sizing",
+      "Details 4": "Ribbed Cuffs",
+      "Details 5": "Printed with Water-Based Discharge Ink",
+      "Details 6": "Premium Ultra Feel",
+      "Details 7": "Designed & Printed in New Jersey / Jetty HQ"
+    }
+  }
+}

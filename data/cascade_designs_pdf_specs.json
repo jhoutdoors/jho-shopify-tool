@@ -1,0 +1,793 @@
+{
+  "230": {
+    "style_number": "230",
+    "brand": "Therm-a-Rest",
+    "style_name": "NeoAir\u00ae XTherm\u2122 NXT Sleeping Pad",
+    "specs": {
+      "Size": "Regular Regular Wide Large",
+      "Dimensions": "51 x 183 x 7.6 cm (20 x 72 x 3 in) 64 x 183 x 7.6 cm (25 x 72 x 3 in) 64 x 196 x 7.6 cm (25 x 77 x 3 in)",
+      "Weight": "440 g (15.5 oz) 540 g (19 oz) 570 g (20 oz)",
+      "Thickness": "7.6 cm (3 in)",
+      "R-Value": "7.3"
+    }
+  },
+  "231": {
+    "style_number": "231",
+    "brand": "Therm-a-Rest",
+    "style_name": "NeoAir\u00ae XTherm\u2122 NXT MAX Sleeping Pad",
+    "specs": {
+      "Size": "Regular Wide Large",
+      "Dimensions": "64 x 183 x 7.6 cm (25 x 72 x 3 in) 64 x 196 x 7.6 cm (25 x 77 x 3 in)",
+      "Weight": "650 g (23 oz) 680 g (24 oz)",
+      "Thickness": "7.6 cm (3 in)",
+      "R-Value": "7.3"
+    }
+  },
+  "228": {
+    "style_number": "228",
+    "brand": "Therm-a-Rest",
+    "style_name": "NeoAir\u00ae XLite\u2122 NXT Sleeping Pad",
+    "specs": {
+      "Size": "Regular Short Regular Regular Wide Large",
+      "Dimensions": "51 x 168 x 7.6 cm (20 x 66 x 3 in) 51 x 183 x 7.6 cm (20 x 72 x 3 in) 64 x 183 x 7.6 cm (25 x 72 x 3 in) 64 x 196 x 7.6 cm (25 x 77 x 3 in)",
+      "Weight": "330 g (11.5 oz) 370 g (13 oz) 450 g (16 oz) 480 g (17 oz)",
+      "Thickness": "7.6 cm (3 in)",
+      "R-Value": "4.5"
+    }
+  },
+  "229": {
+    "style_number": "229",
+    "brand": "Therm-a-Rest",
+    "style_name": "NeoAir\u00ae XLite\u2122 NXT MAX Sleeping Pad",
+    "specs": {
+      "Size": "Regular Wide Large",
+      "Dimensions": "64 x 183 x 7.6 cm (25 x 72 x 3 in) 64 x 196 x 7.6 cm (25 x 77 x 3 in)",
+      "Weight": "540 g (19 oz) 570 g (20 oz)",
+      "Thickness": "7.6 cm (3 in)",
+      "R-Value": "4.5"
+    }
+  },
+  "234": {
+    "style_number": "234",
+    "brand": "Therm-a-Rest",
+    "style_name": "Original Z Lite\u2122 Sleeping Pad",
+    "specs": {
+      "Size": "Regular",
+      "Dimensions": "51 x 183 x 2 cm (20 x 72 x 0.75 in)",
+      "Weight": "410 g (14 oz)",
+      "Thickness": "2 cm (0.75 in)",
+      "R-Value": "1.7"
+    }
+  },
+  "235": {
+    "style_number": "235",
+    "brand": "Therm-a-Rest",
+    "style_name": "Z Lite\u2122 SOL Sleeping Pad",
+    "specs": {
+      "Size": "Short Regular",
+      "Dimensions": "51 x 130 x 2 cm (20 x 51 x 0.75 in) 51 x 183 x 2 cm (20 x 72 x 0.75 in)",
+      "Weight": "290 g (10 oz) 410 g (14 oz)",
+      "Thickness": "2 cm (0.75 in)",
+      "R-Value": "2.0"
+    }
+  },
+  "232": {
+    "style_number": "232",
+    "brand": "Therm-a-Rest",
+    "style_name": "NeoLoft\u2122 Sleeping Pad",
+    "specs": {
+      "Size": "Regular Regular Wide Large",
+      "Dimensions": "56 x 185 x 11.7 cm (22 x 73 x 4.6 in) 66 x 185 x 11.7 cm (26 x 73 x 4.6 in) 66 x 198 x 11.7 cm (26 x 78 x 4.6 in)",
+      "Weight": "710 g (25 oz) 850 g (30 oz) 910 g (32 oz)",
+      "Thickness": "11.7 cm (4.6 in)",
+      "R-Value": "4.7"
+    }
+  },
+  "247": {
+    "style_number": "247",
+    "brand": "Therm-a-Rest",
+    "style_name": "Trail Pro\u2122 Sleeping Pad",
+    "specs": {
+      "Size": "Regular Regular Wide",
+      "Dimensions": "51 x 183 x 7.6 cm (20 x 72 x 3 in) 64 x 183 x 7.6 cm (25 x 72 x 3 in)",
+      "Weight": "850 g (30 oz) 1080 g (38 oz)",
+      "Thickness": "7.6 cm (3 in)",
+      "R-Value": "4.4"
+    }
+  },
+  "246": {
+    "style_number": "246",
+    "brand": "Therm-a-Rest",
+    "style_name": "Trail Pro\u2122 MAX Sleeping Pad",
+    "specs": {
+      "Size": "Regular Wide Large",
+      "Dimensions": "64 x 183 x 7.6 cm (25 x 72 x 3 in) 64 x 196 x 7.6 cm (25 x 77 x 3 in)",
+      "Weight": "1160 g (41 oz) 1240 g (43 oz)",
+      "Thickness": "7.6 cm (3 in)",
+      "R-Value": "4.4"
+    }
+  },
+  "248": {
+    "style_number": "248",
+    "brand": "Therm-a-Rest",
+    "style_name": "Trail ProLite\u2122 Sleeping Pad",
+    "specs": {
+      "Size": "Regular Regular Wide Large",
+      "Dimensions": "51 x 183 x 5 cm (20 x 72 x 2 in) 64 x 183 x 5 cm (25 x 72 x 2 in) 64 x 196 x 5 cm (25 x 77 x 2 in)",
+      "Weight": "680 g (24 oz) 880 g (31 oz) 910 g (32 oz)",
+      "Thickness": "5 cm (2 in)",
+      "R-Value": "3.8"
+    }
+  },
+  "249": {
+    "style_number": "249",
+    "brand": "Therm-a-Rest",
+    "style_name": "Trail Scout\u2122 Sleeping Pad",
+    "specs": {
+      "Size": "Regular",
+      "Dimensions": "51 x 183 x 2.5 cm (20 x 72 x 1 in)",
+      "Weight": "680 g (24 oz)",
+      "Thickness": "2.5 cm (1 in)",
+      "R-Value": "3.1"
+    }
+  },
+  "233": {
+    "style_number": "233",
+    "brand": "Therm-a-Rest",
+    "style_name": "RidgeRest\u00ae Classic Sleeping Pad",
+    "specs": {
+      "Size": "Regular Large",
+      "Dimensions": "51 x 183 x 1.5 cm (20 x 72 x 0.625 in) 64 x 196 x 1.5 cm (25 x 77 x 0.625 in)",
+      "Weight": "400 g (14 oz) 540 g (19 oz)",
+      "Thickness": "1.5 cm (0.63 in)",
+      "R-Value": "2.0"
+    }
+  },
+  "245": {
+    "style_number": "245",
+    "brand": "Therm-a-Rest",
+    "style_name": "MondoKing\u2122 3D Sleeping Pad",
+    "specs": {
+      "Size": "Large XXL",
+      "Dimensions": "64 x 196 x 11 cm (25 x 77 x 4.25 in) 76 x 203 x 11 cm (30 x 80 x 4.25 in)",
+      "Weight": "1990 g (70 oz) 2500 g (88 oz)",
+      "Thickness": "11 cm (4.25 in)",
+      "R-Value": "7"
+    }
+  },
+  "244": {
+    "style_number": "244",
+    "brand": "Therm-a-Rest",
+    "style_name": "LuxuryMap\u2122 Sleeping Pad",
+    "specs": {
+      "Size": "Regular Large Extra Large",
+      "Dimensions": "51 x 183 x 7.6 cm (20 x 72 x 3 in) 64 x 196 x 7.6 cm (25 x 77 x 3 in) 76 x 196 x 7.6 cm (30 x 77 x 3 in)",
+      "Weight": "1480 g (52 oz) 1900 g (67 oz) 2330 g (82 oz)",
+      "Thickness": "7.6 cm (3 in)",
+      "R-Value": "6"
+    }
+  },
+  "243": {
+    "style_number": "243",
+    "brand": "Therm-a-Rest",
+    "style_name": "BaseCamp\u2122 Sleeping Pad",
+    "specs": {
+      "Size": "Regular Large Extra Large",
+      "Dimensions": "51 x 183 x 5 cm (20 x 72 x 2 in) 64 x 196 x 5 cm (25 x 77 x 2 in) 76 x 196 x 5 cm (30 x 77 x 2 in)",
+      "Weight": "1140 g (40 oz) 1530 g (54 oz) 1820 g (64 oz)",
+      "Thickness": "5 cm (2 in)",
+      "R-Value": "6"
+    }
+  },
+  "237": {
+    "style_number": "237",
+    "brand": "Therm-a-Rest",
+    "style_name": "Instant Field Repair Kit",
+    "specs": {
+      "Size": "One Size",
+      "Dimensions": "13 x 15 x 2.5 cm (4 x 6 x 1 in)",
+      "Weight": "60 g (2 oz)"
+    }
+  },
+  "269": {
+    "style_number": "269",
+    "brand": "Therm-a-Rest",
+    "style_name": "Boost 650\u2122 32F/0C Sleeping Bag",
+    "specs": {
+      "Size": "Short Short Wide Regular Regular Wide Long Long Wide"
+    }
+  },
+  "268": {
+    "style_number": "268",
+    "brand": "Therm-a-Rest",
+    "style_name": "Boost 650\u2122 20F/-6C Sleeping Bag",
+    "specs": {
+      "Size": "Short Short Wide Regular Regular Wide Long Long Wide"
+    }
+  },
+  "356": {
+    "style_number": "356",
+    "brand": "Therm-a-Rest",
+    "style_name": "Parsec\u2122 20F/-6C Sleeping Bag",
+    "specs": {
+      "Size": "Regular Long",
+      "Dimensions": "79 x 203 x 13 cm (31 x 80 x 5 in) 83 x 216 x 13 cm (32.5 x 85 x 5 in)",
+      "Weight": "820 g (29 oz) 886 g (31 oz)",
+      "Fill": "WEIGHT 490 g (17 oz) 545 g (19 oz)"
+    }
+  },
+  "355": {
+    "style_number": "355",
+    "brand": "Therm-a-Rest",
+    "style_name": "Parsec\u2122 0F/-18C Sleeping Bag",
+    "specs": {
+      "Size": "Regular Long",
+      "Dimensions": "79 x 203 x 19 cm (31 x 80 x 7.5 in) 83 x 216 x 19 cm (32.5 x 85 x 7.5 in)",
+      "Weight": "1100 g (39 oz) 1194 g (42 oz)",
+      "Fill": "WEIGHT 762 g (27 oz) 857 g (30 oz)"
+    }
+  },
+  "270": {
+    "style_number": "270",
+    "brand": "Therm-a-Rest",
+    "style_name": "Polar Ranger\u2122 -20F/-30C Sleeping Bag",
+    "specs": {
+      "Size": "Regular Long",
+      "Dimensions": "81 x 206 x 17 cm (32 x 81 x 6.5 in) 86 x 218 x 17 cm (34 x 86 x 6.5 in)",
+      "Weight": "1480 g (52 oz) 1560 g (55 oz)",
+      "Fill": "WEIGHT 965 g (34 oz) 1070 g (37.7 oz)"
+    }
+  },
+  "349": {
+    "style_number": "349",
+    "brand": "Therm-a-Rest",
+    "style_name": "Vesper\u2122 32F/0C Quilt",
+    "specs": {
+      "Size": "Regular Long",
+      "Dimensions": "147 x 191 x 11.4 cm (58 x 75 x 4 in) 155 x 201 x 11.4 cm (61 x 79 x 4 in)",
+      "Weight": "440 g (15 oz) 490 g (17 oz)",
+      "Fill": "WEIGHT 240 g (8.5 oz) 270 g (9.5 oz)"
+    }
+  },
+  "348": {
+    "style_number": "348",
+    "brand": "Therm-a-Rest",
+    "style_name": "Vesper\u2122 20F/-6C Quilt",
+    "specs": {
+      "Size": "Regular Long",
+      "Dimensions": "147 x 191 x 10.1 cm (58 x 75 x 4.5 in) 155 x 201 x 10.1 cm (61 x 79 x 4.5 in)",
+      "Weight": "550 g (19 oz) 610 g (21 oz)",
+      "Fill": "WEIGHT 360 g (12.5 oz) 390 g (13.5 oz)"
+    }
+  },
+  "264": {
+    "style_number": "264",
+    "brand": "Therm-a-Rest",
+    "style_name": "Corus\u2122 20F/-6C Quilt",
+    "specs": {
+      "Size": "Regular Long",
+      "Dimensions": "128 x 201 x 11.4 cm (49.5 x 79 x 4.5 in) 135 x 211 x 11.4 cm (53 x 83 x 4.5 in)",
+      "Weight": "735 g (26 oz) 815 g (29 oz)",
+      "Fill": "WEIGHT 530 g (19 oz) 560 g (20 oz)"
+    }
+  },
+  "361": {
+    "style_number": "361",
+    "brand": "Therm-a-Rest",
+    "style_name": "Corus\u2122 32F/0C Quilt",
+    "specs": {
+      "Size": "Regular Long",
+      "Dimensions": "128 x 201 x 10.1 cm (49.5 x 79 x 4 in) 135 x 211 x 10.1 cm (53 x 83 x 4 in)",
+      "Weight": "560 g (20 oz) 620 g (22 oz)",
+      "Fill": "WEIGHT 340 g (12 oz) 370 g (13 oz)"
+    }
+  },
+  "261": {
+    "style_number": "261",
+    "brand": "Therm-a-Rest",
+    "style_name": "Honcho Poncho\u2122",
+    "specs": {
+      "Size": "One Size",
+      "Dimensions": "142 x 200 x 2.5 cm (56 x 79 x 1 in)",
+      "Weight": "690 g (24 oz)",
+      "Fill": "WEIGHT 342 g (12 oz)",
+      "Fabric": "20D Polyester Ripstop/50D Recycled Polyester"
+    }
+  },
+  "225": {
+    "style_number": "225",
+    "brand": "Therm-a-Rest",
+    "style_name": "Lite\u2122 Seat",
+    "specs": {
+      "Size": "One Size",
+      "Dimensions": "33 x 41 x 3.8 cm (13 x 16 x 1.5 in)",
+      "Weight": "113 g (4 oz)",
+      "Thickness": "3.8 cm (1.5 in)",
+      "Materials": "Die-Cut Urethane Foam",
+      "Fabric": "75D Solution Dyed Polyester",
+      "Fill": "Urethane Foam"
+    }
+  },
+  "177": {
+    "style_number": "177",
+    "brand": "MSR",
+    "style_name": "Hubba Hubba\u2122 Bikepack 1 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "1",
+      "Weight": "MINIMUM: 930 g (33 oz) PACKAGED: 1270 g (45 oz)",
+      "Floor": "+ VESTIBULE 1.67 + 0.82 sq. m (18 + 9 sq. ft)"
+    }
+  },
+  "178": {
+    "style_number": "178",
+    "brand": "MSR",
+    "style_name": "Hubba Hubba\u2122 Bikepack 2 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "2",
+      "Weight": "MINIMUM: 1400 g (49 oz) PACKAGED: 1710 g (60 oz)",
+      "Floor": "+ VESTIBULE 2.70 + 1.63 sq. m (29 + 17.5 sq. ft)"
+    }
+  },
+  "182": {
+    "style_number": "182",
+    "brand": "MSR",
+    "style_name": "Hubba Hubba\u2122 LT 1 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "1",
+      "Weight": "MINIMUM: 1070 g (38 oz) PACKAGED: 1230 g (43 oz)",
+      "Floor": "+ VESTIBULE 1.82 + 0.74 sq. m (20 + 8 sq. ft)"
+    }
+  },
+  "183": {
+    "style_number": "183",
+    "brand": "MSR",
+    "style_name": "Hubba Hubba\u2122 LT 2 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "2",
+      "Weight": "MINIMUM: 1360 g (48 oz) PACKAGED: 1540 g (54 oz)",
+      "Floor": "+ VESTIBULE 2.95 + 1.48 sq. m (32 + 16 sq. ft)"
+    }
+  },
+  "184": {
+    "style_number": "184",
+    "brand": "MSR",
+    "style_name": "Hubba Hubba\u2122 LT 3 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "3",
+      "Weight": "MINIMUM: 1980 g (70 oz) PACKAGED: 2170 g (77 oz)",
+      "Floor": "+ VESTIBULE 4.35 + 1.51 sq. m (47 + 16 sq. ft)"
+    }
+  },
+  "179": {
+    "style_number": "179",
+    "brand": "MSR",
+    "style_name": "Hubba Hubba\u2122 HD 1 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "1",
+      "Weight": "MINIMUM: 1200 g (42 oz) PACKAGED: 1360 g (48 oz)",
+      "Floor": "+ VESTIBULE 1.81 + 85 sq. m (19.5 + 9.2 sq. ft)"
+    }
+  },
+  "180": {
+    "style_number": "180",
+    "brand": "MSR",
+    "style_name": "Hubba Hubba\u2122 HD 2 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "2",
+      "Weight": "MINIMUM: 1610 g (57 oz) PACKAGED: 1800 g (63 oz)",
+      "Floor": "+ VESTIBULE 3 + 85.1 sq. m (31.8 + 9.2 sq. ft)"
+    }
+  },
+  "181": {
+    "style_number": "181",
+    "brand": "MSR",
+    "style_name": "Hubba Hubba\u2122 HD 3 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "3",
+      "Weight": "MINIMUM: 2200 g (78 oz) PACKAGED: 2360 g (83 oz)",
+      "Floor": "+ VESTIBULE 4.4 + 87.1 sq. m (46.9 + 9.4 sq. ft)"
+    }
+  },
+  "168": {
+    "style_number": "168",
+    "brand": "MSR",
+    "style_name": "Elixir\u2122 1 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "1",
+      "Weight": "MINIMUM: 1840 g (65 oz) PACKAGED: 2330 g (82 oz)",
+      "Floor": "+ VESTIBULE 1.7 + 0.74 sq. m (18.33 + 8 sq. ft)"
+    }
+  },
+  "169": {
+    "style_number": "169",
+    "brand": "MSR",
+    "style_name": "Elixir\u2122 2 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "2",
+      "Weight": "MINIMUM: 2330 g (82 oz) PACKAGED: 2820 g (99 oz)",
+      "Floor": "+ VESTIBULE 2.8 + 1.41 sq. m (30 + 15 sq. ft)"
+    }
+  },
+  "170": {
+    "style_number": "170",
+    "brand": "MSR",
+    "style_name": "Elixir\u2122 3 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "3",
+      "Weight": "MINIMUM: 2750 g (97 oz) PACKAGED: 3240 g (114 oz)",
+      "Floor": "+ VESTIBULE 3.8 + 1.41 sq. m (41 + 15 sq. ft)"
+    }
+  },
+  "171": {
+    "style_number": "171",
+    "brand": "MSR",
+    "style_name": "Elixir\u2122 4 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "4",
+      "Weight": "MINIMUM: 3720 g (131 oz) PACKAGED: 4210 g (148 oz)",
+      "Floor": "+ VESTIBULE 5.1 + 1.51 sq. m (55 + 16 sq. ft)"
+    }
+  },
+  "172": {
+    "style_number": "172",
+    "brand": "MSR",
+    "style_name": "FreeLite\u2122 1 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "1",
+      "Weight": "MINIMUM: 740 g (26 oz) PACKAGED: 890 g (31 oz)",
+      "Floor": "+ VESTIBULE 1.85 + 0.74 sq. m (20 + 8 sq. ft)"
+    }
+  },
+  "173": {
+    "style_number": "173",
+    "brand": "MSR",
+    "style_name": "FreeLite\u2122 2 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "2",
+      "Weight": "MINIMUM: 910 g (32 oz) PACKAGED: 1060 g (37 oz)",
+      "Floor": "+ VESTIBULE 2.7 + 1.4 sq. m (29 + 15 sq. ft)"
+    }
+  },
+  "174": {
+    "style_number": "174",
+    "brand": "MSR",
+    "style_name": "FreeLite\u2122 3 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "3",
+      "Weight": "MINIMUM: 1070 g (38 oz) PACKAGED: 1230 g (43 oz)",
+      "Floor": "+ VESTIBULE 3.57 + 1.4 sq. m (38.5 + 15 sq. ft)"
+    }
+  },
+  "161": {
+    "style_number": "161",
+    "brand": "MSR",
+    "style_name": "Access\u2122 1 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "1",
+      "Weight": "MINIMUM: 1370 g (48 oz) PACKAGED: 1600 g (56 oz)",
+      "Floor": "+ VESTIBULE 1.76 + 0.23 sq. m (19 + 9 sq. ft)"
+    }
+  },
+  "162": {
+    "style_number": "162",
+    "brand": "MSR",
+    "style_name": "Access\u2122 2 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "2",
+      "Weight": "MINIMUM: 1640 g (58 oz) PACKAGED: 1860 g (65 oz)",
+      "Floor": "+ VESTIBULE 2.69 + 1.62 sq. m (29 + 17.5 sq. ft)"
+    }
+  },
+  "163": {
+    "style_number": "163",
+    "brand": "MSR",
+    "style_name": "Access\u2122 3 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "3",
+      "Weight": "MINIMUM: 1990 g (70 oz) PACKAGED: 2300 g (81 oz)",
+      "Floor": "+ VESTIBULE 3.80 + 1.62 sq. m (41 + 17.5 sq. ft)"
+    }
+  },
+  "166": {
+    "style_number": "166",
+    "brand": "MSR",
+    "style_name": "Remote\u2122 2 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "2",
+      "Weight": "MINIMUM: 3290 g (116 oz) PACKAGED: 3550 g (125 oz)",
+      "Floor": "+ VESTIBULE 3.06 + 2.04 sq. m (33 + 22 sq. ft)"
+    }
+  },
+  "167": {
+    "style_number": "167",
+    "brand": "MSR",
+    "style_name": "Remote\u2122 3 Tent",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "3",
+      "Weight": "MINIMUM: 3990 g (140 oz) PACKAGED: 4310 g (152 oz)",
+      "Floor": "+ VESTIBULE 4.27 + 2.04 sq. m (46 + 22 sq. ft)"
+    }
+  },
+  "191": {
+    "style_number": "191",
+    "brand": "MSR",
+    "style_name": "Advance Pro\u2122 2 Tent",
+    "specs": {
+      "Size": "One Size (PFAS)",
+      "Capacity": "2",
+      "Weight": "MINIMUM: 1300 g (46 oz) PACKAGED: 1460 g (51 oz)",
+      "Floor": "+ VESTIBULE 2.23 + 24 +"
+    }
+  },
+  "165": {
+    "style_number": "165",
+    "brand": "MSR",
+    "style_name": "Front Range\u2122 4-Person Tarp Shelter",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "4",
+      "Weight": "MINIMUM: 740 g (26 oz) PACKAGED: 910 g (32 oz)",
+      "Floor": "+ VESTIBULE 7.52 + 81 +"
+    }
+  },
+  "164": {
+    "style_number": "164",
+    "brand": "MSR",
+    "style_name": "Front Range\u2122 Bug/Floor Insert",
+    "specs": {
+      "Size": "One Size",
+      "Capacity": "4",
+      "Weight": "MINIMUM: 880 g (31 oz) PACKAGED: 1040 g (37 oz)",
+      "Floor": "+ VESTIBULE 4.97 + 53.5 +"
+    }
+  },
+  "337": {
+    "style_number": "337",
+    "brand": "MSR",
+    "style_name": "Rendezvous\u2122 120 Sun Shield",
+    "specs": {
+      "Size": "120 sq ft",
+      "Capacity": "2-4",
+      "Weight": "MINIMUM: 1470 g (52 oz) PACKAGED: 1694 g (57 oz)"
+    }
+  },
+  "338": {
+    "style_number": "338",
+    "brand": "MSR",
+    "style_name": "Rendezvous\u2122 200 Sun Shield",
+    "specs": {
+      "Size": "200 sq ft",
+      "Capacity": "6-10",
+      "Weight": "MINIMUM: 2770 g (96 oz) PACKAGED: 3060 g (108 oz)"
+    }
+  },
+  "157": {
+    "style_number": "157",
+    "brand": "MSR",
+    "style_name": "Tent Pole Repair Splints",
+    "specs": {
+      "Size": "13 mm 16 mm",
+      "Dimensions": "1.3 x 13 x 1.3 cm (0.51 x 5 x 0.51 in) 1.6 x 13 x 1.6 cm (0.63 x 5 x 0.63 in)",
+      "Weight": "13 g (0.46 oz) 18 g (0.63 oz)"
+    }
+  },
+  "054": {
+    "style_number": "054",
+    "brand": "MSR",
+    "style_name": "Aquatabs\u00ae",
+    "specs": {
+      "Size": "30 tablet consumer pack"
+    }
+  },
+  "137": {
+    "style_number": "137",
+    "brand": "MSR",
+    "style_name": "Reactor\u00ae Hanging Kit",
+    "specs": {
+      "Size": "One Size",
+      "Dimensions": "8.7 x 0.8 x 8.6 cm (3.4 x 0.3 x 3.4 in)",
+      "Weight": "28 g (1.0 oz)"
+    }
+  },
+  "126": {
+    "style_number": "126",
+    "brand": "MSR",
+    "style_name": "XGK\u2122 EX Stove",
+    "specs": {
+      "Size": "One Size",
+      "Dimensions": "10 x 10 x 15 cm (4 x 4 x 6 in)",
+      "Weight": "MINIMUM: 384 g (13.5 oz) PACKAGED: 489 g (17.2 oz)"
+    }
+  },
+  "141": {
+    "style_number": "141",
+    "brand": "MSR",
+    "style_name": "Universal Canister Stand",
+    "specs": {
+      "Size": "One Size",
+      "Dimensions": "3.8 x 14 x 2.5 cm (1.5 x 5.5 x 1 in)",
+      "Weight": "34.4 g (1.2 oz)"
+    }
+  },
+  "020": {
+    "style_number": "020",
+    "brand": "MSR",
+    "style_name": "Trail Lite\u2122 2L Pot",
+    "specs": {
+      "Size": "One Size",
+      "Dimensions": "15.0 x 15.5 x 15.5 cm (5.9 x 6.1 x 6.1 in)",
+      "Weight": "249 g (8.8 oz)"
+    }
+  },
+  "320": {
+    "style_number": "320",
+    "brand": "MSR",
+    "style_name": "Alpine\u2122 StowAway\u2122 Pots",
+    "specs": {
+      "Size": "475 mL 775 mL 1.1 L 1.6 L",
+      "Dimensions": "11.7 x 11.7 x 7.6 cm (4.6 x 4.6 x 3 in) 14.2 x 14.2 x 8.6 cm (5.6 x 5.6 x 3.4 in) 16.5 x 16.5 x 9.7 cm (6.5 x 6.5 x 3.8 in) 18.3 x 18.3 x 10.2 cm (7.2 x 7.2 x 4 in)",
+      "Weight": "270 g (9.5 oz) 365 g (13 oz) 440 g (15.5 oz) 550 g (19.5 oz)"
+    }
+  },
+  "001": {
+    "style_number": "001",
+    "brand": "MSR",
+    "style_name": "2 Person Mess Kit",
+    "specs": {
+      "Size": "One Size SIZE One Size",
+      "Dimensions": "14 x 14 x 14 cm (5.5 x 5.5 x 5.5 in) DIMENSIONS 13.5 x 13.5 x 6.3 cm (5.3 x 5.3 x 2.5 in)",
+      "Weight": "136 g (13.2 oz) WEIGHT 59 g (2.1 oz)"
+    }
+  },
+  "012": {
+    "style_number": "012",
+    "brand": "MSR",
+    "style_name": "Folding Utensils",
+    "specs": {
+      "Size": "Red Spork Blue Spork 4 Piece Spoon & Fork Kit 4 Piece Spork Kit",
+      "Dimensions": "3.8 x 20 x 1.3 cm (1.5 x 8 x 0.5 in)",
+      "Weight": "9.5 g (0.35 oz) 9.5 g (0.35 oz) 38 g (1.4 oz) 38 g (1.4 oz)"
+    }
+  },
+  "068": {
+    "style_number": "068",
+    "brand": "MSR",
+    "style_name": "Evo\u2122 Ascent Snowshoes",
+    "specs": {
+      "Size": "22 in",
+      "Dimensions": "20 x 56 x 15 cm (8 x 22 x 6 in)",
+      "Weight": "PER PAIR 1776 g (63 oz)"
+    }
+  },
+  "074": {
+    "style_number": "074",
+    "brand": "MSR",
+    "style_name": "Evo\u2122 Trail Snowshoe Kit",
+    "specs": {
+      "Size": "22 in",
+      "Dimensions": "20 x 81 x 15 cm (11 x 31.5 x 6 in)",
+      "Weight": "PER PAIR 2684 g (94.7 oz)"
+    }
+  },
+  "090": {
+    "style_number": "090",
+    "brand": "MSR",
+    "style_name": "Evo\u2122 Tails",
+    "specs": {
+      "Size": "6 in",
+      "Dimensions": "17.8 x 29 x 3.8 cm (7 x 11.5 x 1.5 in)",
+      "Weight": "340 g (12 oz)"
+    }
+  },
+  "067": {
+    "style_number": "067",
+    "brand": "MSR",
+    "style_name": "DynaLock\u2122 Trail Backcountry Poles",
+    "specs": {
+      "Size": "80-140 cm",
+      "Dimensions": "5 x 140 x 6.4 cm (2 x 55 x 2.5 in)",
+      "Weight": "592 g (21 oz)"
+    }
+  },
+  "102": {
+    "style_number": "102",
+    "brand": "MSR",
+    "style_name": "Snowshoe Standard Strap Keepers",
+    "specs": {
+      "Size": "One Size"
+    }
+  },
+  "206": {
+    "style_number": "206",
+    "brand": "Platypus",
+    "style_name": "QuickDraw\u2122 Filter",
+    "specs": {
+      "Size": "One Size",
+      "Dimensions": "4.6 x 4.6 x 12.7 cm (1.8 x 1.8 x 5 in)",
+      "Weight": "69 g (2.4 oz)"
+    }
+  },
+  "220": {
+    "style_number": "220",
+    "brand": "SealLine",
+    "style_name": "Pro\u2122 Zip Duffel",
+    "specs": {
+      "Size": "40 L 70 L 100 L",
+      "Dimensions": "28 x 61 x 23 cm (13 x 24 x 9 in) 40 x 71 x 28 cm (15.5 x 28 x 11 in) 48 x 74 x 32 cm (19.2 x 29 x 12.6 in)",
+      "Weight": "1000 g (35 oz) 1150 g (40.5 oz) 1300 g (46 oz)",
+      "Materials": "Body: 600D 18 oz Polyurethane Double-Coated Polyester, Bottom/Sides: 400D 24 oz Polyurethane Double-Coated High Tenacity Nylon"
+    }
+  },
+  "218": {
+    "style_number": "218",
+    "brand": "SealLine",
+    "style_name": "Discovery\u2122 Dry Bag",
+    "specs": {
+      "Size": "5 LTR 10 L 20 L 30 L",
+      "Dimensions": "11 x 17 x 25 cm (4 x 7 x 10 in) 13 x 21.5 x 36 cm (5 x 8.5 x 14.5 in) 15 x 25 x 53 cm (6 x 10 x 21 in) 18 x 30 x 55 cm (7 x 12 x 22 in)",
+      "Weight": "175 g (6.2 oz) 275 g (9.7 oz) 390 g (13.8 oz) 500 g (17.6 oz)",
+      "Materials": "300D 18 oz polyurethane-coated polyester"
+    }
+  },
+  "194": {
+    "style_number": "194",
+    "brand": "PackTowl",
+    "style_name": "Personal Artist Series Towel",
+    "specs": {
+      "Size": "Body",
+      "Dimensions": "64 x 137 x 0.25 cm (25 x 54 x 0.1 in)",
+      "Weight": "180 g (6.4 oz)",
+      "Materials": "80% Polyester, 20% Nylon"
+    }
+  },
+  "195": {
+    "style_number": "195",
+    "brand": "PackTowl",
+    "style_name": "Personal Towel",
+    "specs": {
+      "Size": "Face Hand Body Beach",
+      "Dimensions": "25 x 36 x 0.25 cm (10 x 14 x 0.1 in) 42 x 92 x 0.25 cm (16.5 x 36 x 0.1 in) 64 x 137 x 0.25 cm (25 x 54 x 0.1 in) 91 x 150 x 0.25 cm (36 x 59 x 0.1 in)",
+      "Weight": "20 g (0.7 oz) 80 g (2.9 oz) 180 g (6.4 oz) 280 g (9.7 oz)",
+      "Materials": "80% Polyester, 20% Nylon"
+    }
+  },
+  "193": {
+    "style_number": "193",
+    "brand": "PackTowl",
+    "style_name": "Luxe Towel",
+    "specs": {
+      "Size": "Face Hand Body Beach",
+      "Dimensions": "25 x 36 x 0.25 cm (10 x 14 x 0.1 in) 42 x 92 x 0.25 cm (16.5 x 36 x 0.1 in) 64 x 137 x 0.25 cm (25 x 54 x 0.1 in) 91 x 150 x 0.25 cm (36 x 59 x 0.1 in)",
+      "Weight": "30 g (1.1 oz) 130 g (4.6 oz) 300 g (10.4 oz) 460 g (16 oz)",
+      "Materials": "85% Polyester, 15% Nylon"
+    }
+  },
+  "253": {
+    "style_number": "253",
+    "brand": "Therm-a-Rest",
+    "style_name": "Therm-a-Rest Sleeping Bag Hanger",
+    "specs": {
+      "Size": "One Size SIZE One Size"
+    }
+  }
+}

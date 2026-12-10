@@ -1,0 +1,1182 @@
+[
+  {
+    "vendor": "NEMO",
+    "url": "https://www.nemoequipment.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.nemoequipment.com/products.json",
+    "notes": "Confirmed 2026-09-11. Real wholesale catalog already on file (F26/S27) -- DTC data used for images/specs only, not primary matching.",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Roark",
+    "url": "https://www.roark.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.roark.com/products.json",
+    "notes": "Confirmed 2026-09-11. Real wholesale catalog already on file (8 files) -- DTC data used for images/specs only, not primary matching.",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Veloci Running",
+    "url": "https://velocirunning.com/",
+    "platform": "Shopify",
+    "endpoint": "https://velocirunning.com/products.json",
+    "notes": "Confirmed 2026-09-09. 15 products, 219 variants, fetched individually for full schema. DTC-only onboarding, no wholesale catalog on file.",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Chaco",
+    "url": "https://www.chacos.com/",
+    "platform": "Salesforce Commerce Cloud",
+    "endpoint": null,
+    "notes": "confirmed 2026-09-04 -- products.json returns 404 with a demandware.static/Sites-chac... asset path in the HTML (Demandware = Salesforce Commerce Cloud's former name). No public bulk product feed available the way Shopify/WooCommerce have -- same dead-end shape as Birkenstock/Prana. DTC-scraping technique does NOT apply; needs a real vendor wholesale catalog file instead.",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Parks Project",
+    "url": "https://www.parksproject.us/",
+    "platform": "Shopify",
+    "endpoint": "https://www.parksproject.us/products.json",
+    "notes": "confirmed 2026-09-03 per direct user question -- 200 + real products array",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Acorn Slippers",
+    "url": "https://www.acorn.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.acorn.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "ALTRA",
+    "url": "https://www.altrarunning.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.altrarunning.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "AMK Safety",
+    "url": "https://adventuremedicalkits.com/",
+    "platform": "Shopify",
+    "endpoint": "https://adventuremedicalkits.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Aquatabs",
+    "url": "https://www.aquatabs.com/",
+    "platform": "WordPress (no WooCommerce detected)",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Astral",
+    "url": "https://astraldesigns.com/",
+    "platform": "Shopify",
+    "endpoint": "https://astraldesigns.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Backpacker's Pantry",
+    "url": "https://backpackerspantry.com/",
+    "platform": "Shopify",
+    "endpoint": "https://backpackerspantry.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Bedrock Sandals",
+    "url": "https://bedrocksandals.com/",
+    "platform": "Shopify",
+    "endpoint": "https://bedrocksandals.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Belong Designs",
+    "url": "https://belongdesigns.com/",
+    "platform": "Shopify",
+    "endpoint": "https://belongdesigns.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Bertucci",
+    "url": "https://bertucciwatches.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Beyond Yoga",
+    "url": "https://beyondyoga.com/",
+    "platform": "Shopify",
+    "endpoint": "https://beyondyoga.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Big Agnes",
+    "url": "https://www.bigagnes.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.bigagnes.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Birkenstock",
+    "url": "https://www.birkenstock.com/us",
+    "platform": "Salesforce Commerce Cloud",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Black Diamond",
+    "url": "https://blackdiamondequipment.com/",
+    "platform": "Shopify",
+    "endpoint": "https://blackdiamondequipment.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Blenders",
+    "url": "https://www.blenderseyewear.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 403 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Blue Ridge Knives",
+    "url": "https://www.blueridgeknives.com/",
+    "platform": "WordPress (no WooCommerce detected)",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Blundstone",
+    "url": "https://www.blundstone.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.blundstone.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "BOGS",
+    "url": "https://www.bogsfootwear.com/shop/index.html",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Brooks",
+    "url": "https://www.brooksrunning.com/en_us",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 403 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "CamelBak",
+    "url": "https://www.camelbackresort.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Carve Designs",
+    "url": "https://www.carvedesigns.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 403 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Chaco",
+    "url": "https://www.chacos.com/US",
+    "platform": "WordPress (no WooCommerce detected)",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Danner",
+    "url": "https://www.danner.com/",
+    "platform": "Custom LFI portal (not the public site)",
+    "endpoint": null,
+    "notes": "Public danner.com may be Magento per this scan, but confirmed image source is the separate authenticated LFI wholesale portal (lfi.elasticsuite.com), not the consumer site.",
+    "confirmed_prior_session": true,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Darn Tough",
+    "url": "https://darntough.com/",
+    "platform": "Shopify",
+    "endpoint": "https://darntough.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Teva (Deckers)",
+    "url": "https://www.deckers.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Eagles Nest Outfitters",
+    "url": "https://eaglesnestoutfittersinc.com/",
+    "platform": "Shopify",
+    "endpoint": "https://eaglesnestoutfittersinc.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Edelrid",
+    "url": "https://edelrid.com/us-en",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Eureka",
+    "url": "https://eurekacamping.johnsonoutdoors.com/us",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Exofficio",
+    "url": "https://www.exofficio.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 403 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Feetures",
+    "url": "https://feetures.com/",
+    "platform": "Shopify",
+    "endpoint": "https://feetures.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Fjallraven",
+    "url": "https://www.fjallraven.com/us/en-us/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Free Fly",
+    "url": "https://freeflyapparel.com/",
+    "platform": "Shopify",
+    "endpoint": "https://freeflyapparel.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "GARMIN",
+    "url": "https://www.garmin.com/en-US/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Good To-Go",
+    "url": "https://goodto-go.com/",
+    "platform": "Shopify",
+    "endpoint": "https://goodto-go.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "GOODR",
+    "url": "https://goodr.com/",
+    "platform": "Shopify",
+    "endpoint": "https://goodr.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "GRAYL",
+    "url": "https://grayl.com/",
+    "platform": "Shopify",
+    "endpoint": "https://grayl.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Gregory",
+    "url": "https://www.gregory.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 307 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "GROOVE LIFE",
+    "url": "https://www.groovelife.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.groovelife.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "GSI OUTDOORS",
+    "url": "https://gsioutdoors.com/",
+    "platform": "Shopify",
+    "endpoint": "https://gsioutdoors.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "HAIKU",
+    "url": "https://haikubags.com/",
+    "platform": "Shopify",
+    "endpoint": "https://haikubags.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "HELINOX",
+    "url": "https://helinox.com/",
+    "platform": "Shopify",
+    "endpoint": "https://helinox.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "HOKA",
+    "url": "https://www.hoka.com/en/us/",
+    "platform": "Cloudinary / Deckers DMS",
+    "endpoint": null,
+    "notes": "Confirmed via real image URL pattern already in use (dms.deckers.com/hoka/image/upload/...) -- not Shopify.",
+    "confirmed_prior_session": true,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Honey Stinger",
+    "url": "https://honeystinger.com/",
+    "platform": "Shopify",
+    "endpoint": "https://honeystinger.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "HOWLER BROS",
+    "url": "https://howlerbros.com/",
+    "platform": "Shopify",
+    "endpoint": "https://howlerbros.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "HydraPak",
+    "url": "https://www.hydrapak.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.hydrapak.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Hydro Flask",
+    "url": "https://www.hydroflask.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "Confirmed 2026-10-16: products.json returns HTTP 403 with a real Cloudflare 'Just a moment...' JS-challenge body, not a plain 403 -- same wall already documented for Marmot. Not pursued via browser automation for the small (24-row) image gap on hand.",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "INJINJI",
+    "url": "https://www.injinji.com/",
+    "platform": "Magento",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "JETBOIL",
+    "url": "https://jetboil.johnsonoutdoors.com/us",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Jetty",
+    "url": "https://jettylife.com/",
+    "platform": "Shopify",
+    "endpoint": "https://jettylife.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Just Head Outdoors",
+    "url": "https://jhoutdoors.com/collections/just-head-outdoors",
+    "platform": "Shopify",
+    "endpoint": null,
+    "notes": "DO NOT USE -- this URL points back to J&H's own Shopify store (jhoutdoors.com), not an independent vendor site. Scraping it would just reflect whatever J&H has already listed, not fresh vendor-supplied truth. Per explicit user direction (2026-09-03), always ignore this entry for the DTC-scraping workflow. Just Head Outdoors' real, independent image source is Sky Manufacturing's own consumer storefront, skymanufacturing.store -- see the 'Just Head Outdoors' section of CLAUDE.md and VENDOR_IMAGE_PATTERNS in image_resolver.py.",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false,
+    "excluded": true
+  },
+  {
+    "vendor": "Katadyn",
+    "url": "https://www.katadyngroup.com/us/en",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "KAVU",
+    "url": "https://kavu.com/",
+    "platform": "Shopify",
+    "endpoint": "https://kavu.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "KEEN",
+    "url": "https://www.keenfootwear.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.keenfootwear.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "KELTY",
+    "url": "https://kelty.com/",
+    "platform": "Shopify",
+    "endpoint": "https://kelty.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "KUHL",
+    "url": "https://www.kuhl.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "L.L.Bean",
+    "url": "https://www.llbean.com/",
+    "platform": "Adobe Scene7 / Akamai",
+    "endpoint": null,
+    "notes": "Confirmed via real image URL pattern already in use (cdni.llbean.net/is/image/...) -- not Shopify.",
+    "confirmed_prior_session": true,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "LA SPORTIVA",
+    "url": "https://www.lasportivausa.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.lasportivausa.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "LEKI",
+    "url": "https://lekiusa.com/",
+    "platform": "Shopify",
+    "endpoint": "https://lekiusa.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Lems Shoes",
+    "url": "https://www.lemsshoes.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.lemsshoes.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "LOWA",
+    "url": "https://www.lowaboots.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.lowaboots.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Marmot",
+    "url": "https://www.marmot.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "Confirmed 2026-09-11: real Cloudflare JS challenge ('Just a moment...' interstitial), not a plain User-Agent block -- a real browser User-Agent still gets the challenge page from requests.get(). Needs actual browser automation (Claude for Chrome/Playwright) to get past, not just a header fix.",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Matador",
+    "url": "https://www.matadorequipment.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.matadorequipment.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "MAZAMA",
+    "url": "https://mazamadesigns.com/",
+    "platform": "Shopify",
+    "endpoint": "https://mazamadesigns.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Metolius Climbing",
+    "url": "https://www.metoliusclimbing.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.metoliusclimbing.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Mishmi Takin",
+    "url": "https://mishmitakin.com/",
+    "platform": "Shopify",
+    "endpoint": "https://mishmitakin.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "MOUNTAIN HOUSE",
+    "url": "https://mountainhouse.com/",
+    "platform": "Shopify",
+    "endpoint": "https://mountainhouse.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "MSR Gear",
+    "url": "https://cascadedesigns.com/pages/msr",
+    "platform": "Shopify (fingerprint only -- products.json blocked/redirected)",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "NAAK INC",
+    "url": "https://www.naak.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.naak.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "NAT GEO TRAILS ILLUSTRATED",
+    "url": "https://www.natgeomaps.com/trail-maps/trails-illustrated-maps",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 403 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "National Geographic",
+    "url": "https://www.nationalgeographic.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "NEMO EQUIPMENT",
+    "url": "https://www.nemoequipment.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.nemoequipment.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Nikwax",
+    "url": "https://nikwax.com/en-gb/",
+    "platform": "WordPress/WooCommerce (fingerprint only -- Store API not found)",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "NITE IZE",
+    "url": "https://niteize.com/",
+    "platform": "Magento",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "NOCS PROVISIONS",
+    "url": "https://www.nocsprovisions.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.nocsprovisions.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "NOMADIX",
+    "url": "https://www.nomadix.co/",
+    "platform": "Shopify",
+    "endpoint": "https://www.nomadix.co/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "OBOZ",
+    "url": "https://obozfootwear.com/",
+    "platform": "Shopify",
+    "endpoint": "https://obozfootwear.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "OCOOPA",
+    "url": "https://www.ocoopa.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.ocoopa.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "OLUKAI",
+    "url": "https://olukai.com/",
+    "platform": "Shopify",
+    "endpoint": "https://olukai.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "ON",
+    "url": "https://www.on.com/en-us/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "OOFOS",
+    "url": "https://www.oofos.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.oofos.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Opinel Knives",
+    "url": "https://www.opinel-usa.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.opinel-usa.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Osprey",
+    "url": "https://www.osprey.com/",
+    "platform": "Magento",
+    "endpoint": null,
+    "notes": "Confirmed via real network-request capture (see CLAUDE.md Osprey image-sourcing section) -- osprey.com uses /media/catalog/product/ URLs, a Magento convention. This scan's 403 on osprey.com is bot-blocking, not evidence it changed platforms.",
+    "confirmed_prior_session": true,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "OUTDOOR RESEARCH",
+    "url": "https://www.outdoorresearch.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.outdoorresearch.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "PATAGONIA",
+    "url": "https://www.patagonia.com/home/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 404 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "PETZL",
+    "url": "https://www.petzl.com/US/en",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "PISTIL",
+    "url": "https://pistildesigns.com/",
+    "platform": "Shopify",
+    "endpoint": "https://pistildesigns.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Platypus",
+    "url": "https://cascadedesigns.com/pages/platypus",
+    "platform": "Shopify (fingerprint only -- products.json blocked/redirected)",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "POWERSTEP",
+    "url": "https://powerstep.com/",
+    "platform": "Shopify",
+    "endpoint": "https://powerstep.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "PRANA",
+    "url": "https://www.prana.com/",
+    "platform": "Salesforce Commerce Cloud",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "RAB",
+    "url": "https://rab.equipment/us/",
+    "platform": "Magento",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Rainbow Sandals",
+    "url": "https://www.rainbowsandals.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Royal Robbins",
+    "url": "https://www.royalrobbins.com/us/en-us/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "RUFFWEAR",
+    "url": "https://ruffwear.com/",
+    "platform": "Shopify",
+    "endpoint": "https://ruffwear.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Rumpl",
+    "url": "https://www.rumpl.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.rumpl.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "SAWYER",
+    "url": "https://www.sawyer.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Scarpa",
+    "url": "https://us.scarpa.com/",
+    "platform": "Shopify",
+    "endpoint": "https://us.scarpa.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "SEA TO SUMMIT",
+    "url": "https://seatosummit.com/",
+    "platform": "Shopify",
+    "endpoint": "https://seatosummit.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Seal Line",
+    "url": "https://cascadedesigns.com/pages/sealline",
+    "platform": "Shopify (fingerprint only -- products.json blocked/redirected)",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "SECRID",
+    "url": "https://secrid.com/en-us/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Silva",
+    "url": "https://silva-usa.com/",
+    "platform": "Shopify",
+    "endpoint": "https://silva-usa.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "SKI TOPS",
+    "url": "https://www.skitops.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "Smartwool",
+    "url": "https://www.smartwool.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.smartwool.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Sockwell",
+    "url": "https://sockwellusa.com/",
+    "platform": "Shopify",
+    "endpoint": "https://sockwellusa.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "SOLMATE",
+    "url": "https://solmatesocks.com/",
+    "platform": "Shopify",
+    "endpoint": "https://solmatesocks.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "STANLEY",
+    "url": "https://www.stanley1913.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.stanley1913.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "STERLING ROPES",
+    "url": "https://sterlingrope.com/",
+    "platform": "BigCommerce",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "SUNCLOUD",
+    "url": "https://www.suncloudoptics.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.suncloudoptics.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "SUNDAY AFTERNOONS",
+    "url": "https://www.sundayafternoons.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.sundayafternoons.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "SUNSKI",
+    "url": "https://sunski.com/",
+    "platform": "Shopify",
+    "endpoint": "https://sunski.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Suunto",
+    "url": "https://www.suunto.com/",
+    "platform": "Magento",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Tenya",
+    "url": "https://tenaya.net/en/",
+    "platform": "WooCommerce",
+    "endpoint": "https://tenaya.net/en/wp-json/wc/store/v1/products",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Teva",
+    "url": "https://www.teva.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 403 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "THE LANDMARK PROJECT",
+    "url": "https://thelandmarkproject.com/",
+    "platform": "Shopify",
+    "endpoint": "https://thelandmarkproject.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "THE NORTH FACE",
+    "url": "https://www.thenorthface.com/en-us",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 403 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  },
+  {
+    "vendor": "ThermaRest",
+    "url": "https://cascadedesigns.com/pages/thermarest",
+    "platform": "Shopify (fingerprint only -- products.json blocked/redirected)",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Toad&Co.",
+    "url": "https://www.toadandco.com/",
+    "platform": "Shopify",
+    "endpoint": "https://www.toadandco.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Topo Athletic",
+    "url": "https://www.topoathletic.com/",
+    "platform": "Custom / own CDN",
+    "endpoint": null,
+    "notes": "Confirmed via real image URL pattern already in use (topoathletic.com/sca-product-images/...) -- not Shopify, this scan's \"unrecognized\" is consistent, not just a block.",
+    "confirmed_prior_session": true,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "TOPO DESIGNS",
+    "url": "https://topodesigns.com/",
+    "platform": "Shopify",
+    "endpoint": "https://topodesigns.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Trango",
+    "url": "https://trango.com/",
+    "platform": "Shopify",
+    "endpoint": "https://trango.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "TREADLABS",
+    "url": "https://treadlabs.com/",
+    "platform": "Shopify",
+    "endpoint": "https://treadlabs.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "TURTLE FUR",
+    "url": "https://turtlefur.com/",
+    "platform": "Shopify",
+    "endpoint": "https://turtlefur.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Turtlebox",
+    "url": "https://turtleboxaudio.com/",
+    "platform": "Shopify",
+    "endpoint": "https://turtleboxaudio.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "VUORI",
+    "url": "https://vuoriclothing.com/",
+    "platform": "Shopify (fingerprint only -- products.json blocked/redirected)",
+    "endpoint": null,
+    "notes": "HTTP 200 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Wild Tribute",
+    "url": "https://wildtribute.com/",
+    "platform": "Shopify",
+    "endpoint": "https://wildtribute.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "YAKIMA RACKS",
+    "url": "https://yakima.com/",
+    "platform": "Shopify",
+    "endpoint": "https://yakima.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "Yaktrax",
+    "url": "https://yaktrax.com/",
+    "platform": "Shopify",
+    "endpoint": "https://yaktrax.com/products.json",
+    "notes": "1 sample product(s) returned",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": false
+  },
+  {
+    "vendor": "YETI",
+    "url": "https://www.yeti.com/",
+    "platform": "unrecognized",
+    "endpoint": null,
+    "notes": "HTTP 403 on homepage fetch",
+    "confirmed_prior_session": false,
+    "needs_browser_recheck": true
+  }
+]

@@ -1,0 +1,1859 @@
+{
+  "womens-trail-blazer-mid-waterproof": {
+    "style_number": "womens-trail-blazer-mid-waterproof",
+    "dtc_title": "Women's Trail Blazer Mid Waterproof",
+    "specs": {
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Microfiber & Perforated Suede",
+      "Lining": "Waterproof membrane",
+      "Midsole": "EVA",
+      "Outsole": "Full rubber Trail Traction Outsole with 3.5mm lugs",
+      "Insole": "Max Cork Insole",
+      "Stack Height": "14mm",
+      "Drop": "Zero-Drop",
+      "Weight": "12.9oz (Women's 11.5)",
+      "Vegan": "No"
+    }
+  },
+  "mens-trail-blazer-mid-waterproof": {
+    "style_number": "mens-trail-blazer-mid-waterproof",
+    "dtc_title": "Men's Trail Blazer Mid Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Microfiber & Perforated Suede",
+      "Lining": "Waterproof membrane",
+      "Midsole": "EVA",
+      "Outsole": "Full rubber Trail Traction Outsole with 3.5mm lugs",
+      "Insole": "Max Cork Insole",
+      "Stack Height": "14mm",
+      "Drop": "Zero-Drop",
+      "Weight": "12.9oz (Men's 10)",
+      "Vegan": "No"
+    }
+  },
+  "womens-chelsea-boot-tuff-pro": {
+    "style_number": "womens-chelsea-boot-tuff-pro",
+    "dtc_title": "Women's Chelsea Boot Tuff Pro",
+    "specs": {
+      "Water Resistant": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-Grain Leather",
+      "Lining": "Leather ankle cuff and polyester",
+      "Outsole": "Rugged rubber outsole with 4mm lugs",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "16.0mm (not including 3.5mm insole)",
+      "Drop": "Zero-Drop",
+      "Weight": "13.8oz (W11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "mens-chelsea-boot-tuff-pro": {
+    "style_number": "mens-chelsea-boot-tuff-pro",
+    "dtc_title": "Men's Chelsea Boot Tuff Pro",
+    "specs": {
+      "Water Resistant": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-Grain Leather",
+      "Lining": "Leather ankle cuff and polyester",
+      "Outsole": "Rugged rubber outsole with 4mm lugs",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "16.0mm (not including 3.5mm insole)",
+      "Drop": "Zero-Drop",
+      "Weight": "13.8oz (M10)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "womens-chelsea-boot-tuff-pro-waterproof": {
+    "style_number": "womens-chelsea-boot-tuff-pro-waterproof",
+    "dtc_title": "Women's Chelsea Boot Tuff Pro Waterproof",
+    "specs": {
+      "Waterproof": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain pebbled leather",
+      "Lining": "Waterproof membrane",
+      "Outsole": "Vibram \u00ae Megagrip",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "16.0mm (not including 3.5mm insole)",
+      "Drop": "Zero-Drop",
+      "Weight": "14oz (W11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "mens-chelsea-boot-tuff-pro-waterproof": {
+    "style_number": "mens-chelsea-boot-tuff-pro-waterproof",
+    "dtc_title": "Men's Chelsea Boot Tuff Pro Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain pebbled leather",
+      "Lining": "Waterproof membrane",
+      "Outsole": "Vibram\u00ae Megagrip",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "19.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "14oz (M10)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "mens-trail-blazer-leather": {
+    "style_number": "mens-trail-blazer-leather",
+    "dtc_title": "Men's Trail Blazer Leather",
+    "specs": {
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Full-Grain Leather",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Full Rubber Trail Traction Outsole with 3mm lugs",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "14mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.8oz (Men's 10)",
+      "Vegan": "No"
+    }
+  },
+  "womens-zenspeed-lite": {
+    "style_number": "womens-zenspeed-lite",
+    "dtc_title": "Women's ZENSPEED Lite",
+    "specs": {
+      "Feature": "TrueFit\u2122 Last : Foot-shaped, tailored fit",
+      "Wide Width": "Similar to Lems original wide fit",
+      "Medium Width": "Similar to Trailhead",
+      "Upper": "Engineered Mesh",
+      "Lining": "Polyester",
+      "Feature 2": "ZENCELL \u2122 Midsole : Highly responsive EVA & 10% PEBA",
+      "Outsole": "3.5mm super light floating rubber",
+      "Insole": "Minimal Cork Insole",
+      "Heel Stack": "24mm",
+      "Forefoot Stack": "22mm",
+      "Drop": "2mm",
+      "Weight": "7oz (Women's 8)",
+      "Vegan": "Yes"
+    }
+  },
+  "womens-zenspeed": {
+    "style_number": "womens-zenspeed",
+    "dtc_title": "Women's ZENSPEED+",
+    "specs": {
+      "Feature": "TrueFit\u2122 Last : Foot-shaped, tailored fit",
+      "Wide Width": "Similar to Lems original wide fit",
+      "Medium Width": "Similar to Trailhead",
+      "Upper": "Engineered Mesh",
+      "Lining": "Polyester",
+      "Feature 2": "ZENCELL \u2122 Midsole : Highly responsive EVA & 10% PEBA",
+      "Outsole": "3.5mm super light floating rubber",
+      "Insole": "Minimal Cork Insole",
+      "Heel Stack": "31mm",
+      "Forefoot Stack": "26mm",
+      "Drop": "5mm",
+      "Weight": "7.4oz (Women's 8)",
+      "Vegan": "Yes"
+    }
+  },
+  "mens-zenspeed": {
+    "style_number": "mens-zenspeed",
+    "dtc_title": "Men's ZENSPEED+",
+    "specs": {
+      "Feature": "TrueFit\u2122 Last : Foot-shaped, tailored fit",
+      "Wide Width": "Similar to original Lems wide fit",
+      "Medium Width": "Similar to Trailhead",
+      "Upper": "Engineered Mesh",
+      "Lining": "Polyester",
+      "Feature 2": "ZENCELL \u2122 Midsole : Highly responsive EVA & 10% PEBA",
+      "Outsole": "3.5mm super light floating rubber",
+      "Insole": "Minimal Cork Insole",
+      "Heel Stack": "31mm",
+      "Forefoot Stack": "26mm",
+      "Drop": "5mm",
+      "Weight": "9.4oz (Men's 10)",
+      "Vegan": "Yes"
+    }
+  },
+  "lems-mountain-tee": {
+    "style_number": "lems-mountain-tee",
+    "dtc_title": "Lems Mountain Tee",
+    "specs": {
+      "Material": "100% Ringspun Cotton",
+      "Shirt Brand": "Comfort Colors"
+    }
+  },
+  "mens-switchback-sandal-knit": {
+    "style_number": "mens-switchback-sandal-knit",
+    "dtc_title": "Men's Switchback Sandal Knit",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Engineered Knit",
+      "Outsole": "Full rubber",
+      "Barefoot Footbed": "\u2122 : Anatomically contoured",
+      "Stack Height": "14-17mm",
+      "Drop": "3.0mm",
+      "Weight": "8.8 oz (Men's 10)",
+      "Vegan": "Yes"
+    }
+  },
+  "womens-switchback-sandal-knit": {
+    "style_number": "womens-switchback-sandal-knit",
+    "dtc_title": "Women's Switchback Sandal Knit",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Engineered Knit",
+      "Outsole": "Full rubber",
+      "Barefoot Footbed": "\u2122 : Anatomically contoured",
+      "Stack Height": "14-17mm",
+      "Drop": "3.0mm",
+      "Weight": "8.8 oz (Men's 10)",
+      "Vegan": "Yes"
+    }
+  },
+  "mens-mesa-verde": {
+    "style_number": "mens-mesa-verde",
+    "dtc_title": "Men's Mesa Verde",
+    "specs": {
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Microfiber & Air Mesh",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Full rubber Trail Traction Outsole with 3mm lugs",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "14mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.03oz (Men's 10)",
+      "Vegan": "Yes"
+    }
+  },
+  "womens-mesa-verde": {
+    "style_number": "womens-mesa-verde",
+    "dtc_title": "Women's Mesa Verde",
+    "specs": {
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Microfiber & Air Mesh",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Full rubber Trail Traction Outsole with 3mm lugs",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "14mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.03oz (Women's 11.5)",
+      "Vegan": "Yes"
+    }
+  },
+  "mens-trail-thrasher-pro-waterproof": {
+    "style_number": "mens-trail-thrasher-pro-waterproof",
+    "dtc_title": "Men's Trail Thrasher Pro Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Nubuck",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Vibram\u00ae Megagrip",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "16mm",
+      "Drop": "Zero-Drop",
+      "Weight": "14.3oz (Men's 10)",
+      "Vegan": "No"
+    }
+  },
+  "womens-trail-thrasher-pro-waterproof": {
+    "style_number": "womens-trail-thrasher-pro-waterproof",
+    "dtc_title": "Women's Trail Thrasher Pro Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Nubuck",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Vibram\u00ae Megagrip",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "16mm",
+      "Drop": "Zero-Drop",
+      "Weight": "14.3oz (Women's 11.5)",
+      "Vegan": "No"
+    }
+  },
+  "womens-tactical-pro-mid-boot": {
+    "style_number": "womens-tactical-pro-mid-boot",
+    "dtc_title": "Women's Tactical Pro Mid Boot",
+    "specs": {
+      "Water Resistant": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Night Hawk Upper": "Full-Grain Leather & Nylon",
+      "Coyote Upper": "Reverse Calf Skin Leather & Nylon",
+      "Lining": "Polyester",
+      "Outsole": "Vibram\u00ae Megagrip",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "19.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "15.4 oz (W11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit"
+    }
+  },
+  "mens-tactical-pro-mid-boot": {
+    "style_number": "mens-tactical-pro-mid-boot",
+    "dtc_title": "Men's Tactical Pro Mid Boot",
+    "specs": {
+      "Water Resistant": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Night Hawk Upper": "Full-Grain Leather & Nylon",
+      "Coyote Upper": "Reverse Calf Skin Leather & Nylon",
+      "Lining": "Polyester",
+      "Outsole": "Vibram\u00ae Megagrip",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "19.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "15.4 oz (M10)",
+      "Vegan": "No",
+      "Care & Treatment": "Nikwax Suede Spray or Otter Wax Boot Wax"
+    }
+  },
+  "womens-tactical-pro-tall-boot": {
+    "style_number": "womens-tactical-pro-tall-boot",
+    "dtc_title": "Women's Tactical Pro Tall Boot",
+    "specs": {
+      "Water Resistant": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Coyote Upper": "Reverse Calf Skin Leather & Nylon",
+      "Night Hawk Upper": "Full-Grain Leather & Nylon",
+      "Lining": "Polyester",
+      "Outsole": "Vibram\u00ae Megagrip",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "19.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "16.1 oz (W11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Nikwax Suede Spray or Otter Wax Boot Wax"
+    }
+  },
+  "mens-tactical-pro-tall-boot": {
+    "style_number": "mens-tactical-pro-tall-boot",
+    "dtc_title": "Men's Tactical Pro Tall Boot",
+    "specs": {
+      "Water Resistant": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Coyote Upper": "Reverse Calf Skin Leather + Nylon",
+      "Night Hawk Upper": "Full-Grain Leather",
+      "Lining": "Polyester",
+      "Outsole": "Vibram\u00ae Megagrip",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "19.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "16.1 oz (M10)",
+      "Vegan": "No",
+      "Care & Treatment": "Nikwax Suede Spray or Otter Wax Boot Wax"
+    }
+  },
+  "lems-trail-split-toesock": {
+    "style_number": "lems-trail-split-toesock",
+    "dtc_title": "Lems Trail Split Toesock",
+    "specs": {
+      "Material": "58 % Polyamid, 39% CoolMax \u00ae, 3% Lycra\u00ae"
+    }
+  },
+  "lems-run-no-show-toesock": {
+    "style_number": "lems-run-no-show-toesock",
+    "dtc_title": "Lems Run No-Show Toesock",
+    "specs": {
+      "Material": "68 % Polyamid, 28% CoolMax \u00ae, 5% Lycra\u00ae"
+    }
+  },
+  "lems-fitness-ankle-toesock": {
+    "style_number": "lems-fitness-ankle-toesock",
+    "dtc_title": "Lems Fitness Ankle Toesock",
+    "specs": {
+      "Material": "70 % CoolMax \u00ae, 25% Nylon, 3% Lycra\u00ae"
+    }
+  },
+  "lems-outdoor-crew-toesock": {
+    "style_number": "lems-outdoor-crew-toesock",
+    "dtc_title": "Lems Outdoor Crew Toesock",
+    "specs": {
+      "Material (Outdoor)": "64% Merino Wool, 33% Nylon, 3% Lycra\u00ae",
+      "Material (Outdoor 2.0)": "58% Nylon, 39% CoolMax EcoMade \u00ae, 3% Lycra\u00ae"
+    }
+  },
+  "mens-summit-pro-boot": {
+    "style_number": "mens-summit-pro-boot",
+    "dtc_title": "Men's Summit Pro Boot",
+    "specs": {
+      "Water Resistant": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Water Resistant Full-Grain Leather",
+      "Lining": "Calf Skin Leather",
+      "Outsole": "Vibram\u00ae Megagrip",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "19.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "16.5 oz (M10)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit"
+    }
+  },
+  "womens-summit-pro-boot": {
+    "style_number": "womens-summit-pro-boot",
+    "dtc_title": "Women's Summit Pro Boot",
+    "specs": {
+      "Water Resistant": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Water Resistant Full-Grain Leather",
+      "Lining": "Calf Skin Leather",
+      "Outsole": "Vibram\u00ae Megagrip",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "19.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "16.5 oz (W11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit"
+    }
+  },
+  "womens-zen-clog": {
+    "style_number": "womens-zen-clog",
+    "dtc_title": "Women's Zen Clog",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Suede",
+      "Lining": "Half Microfiber, Half Unlined",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Max Cork Insole (non-removable)",
+      "Stack Height": "11.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8.9 oz (Women's 11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Suede Kit or Nikwax Suede Spray"
+    }
+  },
+  "mens-zen-clog": {
+    "style_number": "mens-zen-clog",
+    "dtc_title": "Men's Zen Clog",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Suede",
+      "Lining": "Half Microfiber, Half Unlined",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Max Cork Insole (non-removable)",
+      "Stack Height": "11.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8.9 oz (Men's 10)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Suede Kit or Nikwax Suede Spray"
+    }
+  },
+  "mens-breck-boot-insulated": {
+    "style_number": "mens-breck-boot-insulated",
+    "dtc_title": "Men's Breck Boot Insulated",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Temperature Rating": "Down to 10 \u00b0F",
+      "Tongue": "Gusseted",
+      "Boot Height": "8\"",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Leather and nylon",
+      "Lining": "4mm 3M\u2122 Thinsulate\u2122",
+      "Outsole": "Trail Traction outsole with 3.5mm lugs",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "14.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "19.5 oz (Men's 10)",
+      "Care & Treatment": "Nikwax Waterproofing Spray",
+      "Vegan": "No"
+    }
+  },
+  "womens-breck-boot-insulated": {
+    "style_number": "womens-breck-boot-insulated",
+    "dtc_title": "Women's Breck Boot Insulated",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Temperature Rating": "Down to 10 \u00b0F",
+      "Tongue": "Gusseted",
+      "Boot Height": "8\"",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Leather and nylon",
+      "Lining": "4mm 3M\u2122 Thinsulate\u2122",
+      "Outsole": "Trail Traction outsole with 3.5mm lugs",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "14.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "19.5 oz (Women's 11.5)",
+      "Care & Treatment": "Nikwax Waterproofing Spray",
+      "Vegan": "No"
+    }
+  },
+  "womens-trail-blazer-mid": {
+    "style_number": "womens-trail-blazer-mid",
+    "dtc_title": "Women's Trail Blazer Mid",
+    "specs": {
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Microfiber & Perforated Suede",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Full rubber Trail Traction Outsole with 3.5mm lugs",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "14mm",
+      "Drop": "Zero-Drop",
+      "Weight": "12.9oz (Women's 11.5)",
+      "Vegan": "No"
+    }
+  },
+  "mens-trail-blazer-mid": {
+    "style_number": "mens-trail-blazer-mid",
+    "dtc_title": "Men's Trail Blazer Mid",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Microfiber & Perforated Suede",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Full rubber Trail Traction Outsole with 3.5mm lugs",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "14mm",
+      "Drop": "Zero-Drop",
+      "Weight": "12.9oz (Men's 10)",
+      "Vegan": "No"
+    }
+  },
+  "womens-trail-thrasher": {
+    "style_number": "womens-trail-thrasher",
+    "dtc_title": "Women's Trail Thrasher",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Nubuck and Perforated Suede",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Rugged rubber outsole with 4mm lugs",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "16mm",
+      "Drop": "Zero-Drop",
+      "Weight": "13.4oz (Women's 11.5)",
+      "Vegan": "No"
+    }
+  },
+  "mens-trail-thrasher": {
+    "style_number": "mens-trail-thrasher",
+    "dtc_title": "Men's Trail Thrasher",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Nubuck and Perforated Suede",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Rugged rubber outsole with 4mm lugs",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "16mm",
+      "Drop": "Zero-Drop",
+      "Weight": "13.4oz (Men's 10)",
+      "Vegan": "No"
+    }
+  },
+  "pure-polish": {
+    "style_number": "pure-polish",
+    "dtc_title": "Pure Polish",
+    "specs": {
+      "Ingredients": "Orange oil, beeswax, coconut oil, carnauba wax, candelilla wax, earth & mineral pigment, mixed tocopherols",
+      "More Info": "Every jar is small-batch, handmade in Bend, Oregon USA. Our ingredients are 100% Biodegradable and Non-Toxic to humans"
+    }
+  },
+  "mens-mariner": {
+    "style_number": "mens-mariner",
+    "dtc_title": "Men's Mariner",
+    "specs": {
+      "Last": "Lems WIDE Natural-Shape \u2122 Last",
+      "Upper": "Full-grain leather",
+      "Lining": "Microfiber heel",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Feature": "Insole: Max Cork insole",
+      "Stack Height": "10.0mm",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "8.0oz (M10)",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "womens-mariner": {
+    "style_number": "womens-mariner",
+    "dtc_title": "Women's Mariner",
+    "specs": {
+      "Last": "Lems WIDE Natural-Shape \u2122 Last",
+      "Upper": "Full-grain leather",
+      "Lining": "Microfiber heel",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Feature": "Insole: Max Cork insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8.0oz (W11.5)",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "womens-switchback-sandal": {
+    "style_number": "womens-switchback-sandal",
+    "dtc_title": "Women's Switchback Sandal",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper (Leather Straps)": "Mojave, Scorpion & Sandstorm",
+      "Upper (Nylon Straps)": "Cactus & Oasis",
+      "Lining": "Neoprene & microfiber",
+      "Outsole": "Full rubber",
+      "Barefoot Footbed": "\u2122 : Anatomically contoured",
+      "Stack Height": "14-17mm",
+      "Drop": "3.0mm",
+      "Weight": "8.8 oz (Women's 12)",
+      "Vegan": "Cactus & Oasis",
+      "Non-Vegan": "Mojave, Scorpion & Sandstorm"
+    }
+  },
+  "mens-switchback-sandal": {
+    "style_number": "mens-switchback-sandal",
+    "dtc_title": "Men's Switchback Sandal",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper (Leather Straps)": "Mojave, Scorpion & Sandstorm",
+      "Upper (Nylon Straps)": "Cactus & Oasis",
+      "Lining": "Neoprene & microfiber",
+      "Outsole": "Full rubber",
+      "Barefoot Footbed": "\u2122 : Anatomically contoured",
+      "Stack Height": "14-17mm",
+      "Drop": "3.0mm",
+      "Weight": "8.8 oz (Men's 10)",
+      "Vegan": "Cactus & Oasis",
+      "Non-Vegan": "Mojave, Scorpion & Sandstorm"
+    }
+  },
+  "womens-trail-blazer": {
+    "style_number": "womens-trail-blazer",
+    "dtc_title": "Women's Trail Blazer",
+    "specs": {
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Microfiber & Air Mesh",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Full rubber Trail Traction Outsole with 3mm lugs",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "14mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.8oz (Women's 11.5)",
+      "Non-Vegan": "Safari"
+    }
+  },
+  "mens-malibu": {
+    "style_number": "mens-malibu",
+    "dtc_title": "Men's Malibu",
+    "specs": {
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Polyester Canvas",
+      "Lining": "Polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "6.3oz (M10)",
+      "Vegan": "Yes"
+    }
+  },
+  "mens-trail-blazer": {
+    "style_number": "mens-trail-blazer",
+    "dtc_title": "Men's Trail Blazer",
+    "specs": {
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Microfiber & Air Mesh",
+      "Lining": "Polyester",
+      "Midsole": "EVA",
+      "Outsole": "Full rubber Trail Traction Outsole with 3mm lugs",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "14mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.8oz (Men's 10)",
+      "Non-Vegan": "Safari"
+    }
+  },
+  "mens-chelsea-boot-tuff-waterproof": {
+    "style_number": "mens-chelsea-boot-tuff-waterproof",
+    "dtc_title": "Men's Chelsea Boot Tuff Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain pebbled leather",
+      "Lining": "Faux fur ankle cuff and waterproof membrane",
+      "Outsole": "Winter traction outsole with 4mm lugs and zig-zag siping",
+      "Insole": "Adventure Poly Insole & additional Personalize Fit Insole (included)",
+      "Stack Height": "16.0mm (not including 3.5mm insole)",
+      "Drop": "Zero-Drop",
+      "Weight": "14oz (M10)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "womens-chelsea-boot-tuff-waterproof": {
+    "style_number": "womens-chelsea-boot-tuff-waterproof",
+    "dtc_title": "Women's Chelsea Boot Tuff Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain pebbled leather",
+      "Lining": "Faux fur ankle cuff and waterproof membrane",
+      "Outsole": "Winter traction outsole with 4mm lugs and zig-zag siping",
+      "Insole": "Adventure Poly Insole & additional Personalize Fit Insole (included)",
+      "Stack Height": "16.0mm (not including 3.5mm insole)",
+      "Drop": "Zero-Drop",
+      "Weight": "14oz (W11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "womens-breck-boot-waterproof": {
+    "style_number": "womens-breck-boot-waterproof",
+    "dtc_title": "Women's Breck Boot Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Tongue": "Gusseted",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Leather and nylon",
+      "Lining": "Waterproof membrane",
+      "Outsole": "Trail Traction outsole with 3.5mm lugs",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "14.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "17 oz (Women's 11.5)",
+      "Care & Treatment": "Nikwax Waterproofing Spray"
+    }
+  },
+  "mens-breck-boot-waterproof": {
+    "style_number": "mens-breck-boot-waterproof",
+    "dtc_title": "Men's Breck Boot Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Tongue": "Gusseted",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Leather and nylon",
+      "Lining": "Waterproof membrane",
+      "Outsole": "Trail Traction outsole with 3.5mm lugs",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "14.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "17 oz (Men's 10)",
+      "Care & Treatment": "Nikwax Waterproofing Spray"
+    }
+  },
+  "womens-chelsea-boot-tuff": {
+    "style_number": "womens-chelsea-boot-tuff",
+    "dtc_title": "Women's Chelsea Boot Tuff",
+    "specs": {
+      "Water Resistant": "Wheat & Rustic",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain oiled leather",
+      "Lining": "Leather ankle cuff and polyester",
+      "Outsole": "Rugged rubber outsole with 4mm lugs",
+      "Insole": "Minimal Cork Insole & additional Personalize Fit Insole (included)",
+      "Stack Height": "16.0mm (not including 3.5mm insole)",
+      "Drop": "Zero-Drop",
+      "Weight": "13.8oz (W11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit"
+    }
+  },
+  "mens-chelsea-boot-tuff": {
+    "style_number": "mens-chelsea-boot-tuff",
+    "dtc_title": "Men's Chelsea Boot Tuff",
+    "specs": {
+      "Water Resistant": "Wheat & Rustic",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain oiled leather",
+      "Lining": "Leather ankle cuff and polyester",
+      "Outsole": "Rugged rubber outsole with 4mm lugs",
+      "Insole": "Minimal Cork Insole & additional Personalize Fit Insole (included)",
+      "Stack Height": "16.0mm (not including 3.5mm insole)",
+      "Drop": "Zero-Drop",
+      "Weight": "13.8oz (M10)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit"
+    }
+  },
+  "pendleton-wool-socks": {
+    "style_number": "pendleton-wool-socks",
+    "dtc_title": "Pendleton Wool Sock",
+    "specs": {
+      "Feature": "Medium sizing: Men's 5-9 / Women's 6-10",
+      "Feature 2": "Large sizing: Men's 9-12 / Women's 10-13",
+      "Feature 3": "Merino wool/Nylon blend"
+    }
+  },
+  "pendleton-cotton-socks": {
+    "style_number": "pendleton-cotton-socks",
+    "dtc_title": "Pendleton Cotton Sock",
+    "specs": {
+      "Feature": "Medium sizing: Men's 5-9 / Women's 6-10",
+      "Feature 2": "Large sizing: Men's 9-12 / Women's 10-13",
+      "Feature 3": "Cotton/Polyester blend"
+    }
+  },
+  "womens-chukka-grip": {
+    "style_number": "womens-chukka-grip",
+    "dtc_title": "Women's Chukka Grip",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Canvas Upper": "Canvas and microfiber",
+      "Leather Upper": "Full-grain leather and microfiber",
+      "Lining": "100% polyester",
+      "Outsole": "Full rubber grip",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "13.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.3oz (Canvas - Women's 11.5) 12.2oz (Leather - Women's 11.5)",
+      "Vegan": "Yes - Canvas, No - Leather"
+    }
+  },
+  "mens-chukka-grip": {
+    "style_number": "mens-chukka-grip",
+    "dtc_title": "Men's Chukka Grip",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Feature": "Canvas Upper: Canvas and microfiber",
+      "Leather Upper": "Full-grain leather and microfiber",
+      "Lining": "100% polyester",
+      "Outsole": "Full rubber grip",
+      "Feature 2": "Insole: Minimal Cork Insole",
+      "Stack Height": "13.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.3 oz (Canvas - Men's 10) 12.2oz (Leather - Men's 10)",
+      "Vegan": "Yes - Canvas, No - Leather"
+    }
+  },
+  "mens-drifter-grip": {
+    "style_number": "mens-drifter-grip",
+    "dtc_title": "Men's Drifter Grip",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Full-grain leather",
+      "Lining": "Polyester",
+      "Outsole": "Full ruber grip",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "13.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.2oz (Men's 10)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "womens-primal-zen-leather": {
+    "style_number": "womens-primal-zen-leather",
+    "dtc_title": "Women's Primal Zen Leather",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain leather",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "11.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.1 oz (Women's 11.5)",
+      "Vegan": "No",
+      "Feature": "Care & Treatment: Otterwax or Nikwax"
+    }
+  },
+  "mens-primal-zen-leather": {
+    "style_number": "mens-primal-zen-leather",
+    "dtc_title": "Men's Primal Zen Leather",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain leather",
+      "Lining": "100% polyester",
+      "Feature": "Outsole: Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "11.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.1 oz (Men's 10)",
+      "Vegan": "No",
+      "Feature 2": "Care & Treatment: Otterwax or Nikwax"
+    }
+  },
+  "womens-chillum-grip": {
+    "style_number": "womens-chillum-grip",
+    "dtc_title": "Women's Chillum Grip",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Feature": "Upper: Full-grain oiled leather",
+      "Lining": "100% polyester",
+      "Outsole": "Full rubber grip",
+      "Feature 2": "Insole: Minimal Cork Insole",
+      "Stack Height": "13.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "11 oz (Women's 11.5)",
+      "Vegan": "No"
+    }
+  },
+  "mens-chillum-grip": {
+    "style_number": "mens-chillum-grip",
+    "dtc_title": "Men's Chillum Grip",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Feature": "Upper: Full-grain oiled leather",
+      "Lining": "100% polyester",
+      "Outsole": "Full rubber grip",
+      "Feature 2": "Insole: Minimal Cork Insole",
+      "Stack Height": "13.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "11 oz (Men's 10)",
+      "Vegan": "No"
+    }
+  },
+  "womens-primal-eco": {
+    "style_number": "womens-primal-eco",
+    "dtc_title": "Women's Primal Eco",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Tongue": "Gusseted",
+      "Upper": "Recycled microfiber & air mesh",
+      "Lining": "100% polyester",
+      "Feature": "Outsole: Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "9.5mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8.9 oz (Women's 11.5)",
+      "Vegan": "Yes",
+      "Feature 2": "Care & Treatment: Nikwax"
+    }
+  },
+  "mens-primal-eco": {
+    "style_number": "mens-primal-eco",
+    "dtc_title": "Men's Primal Eco",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Tongue": "Gusseted",
+      "Upper": "Recycled microfiber & air mesh",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "9.5mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8.9 oz (Men's 10)",
+      "Vegan": "Yes",
+      "Feature": "Care & Treatment: Nikwax"
+    }
+  },
+  "womens-laguna": {
+    "style_number": "womens-laguna",
+    "dtc_title": "Women's Laguna",
+    "specs": {
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Cotton Canvas Upper": "Mist, Seafoam, Lily Pad",
+      "Polyester Canvas Upper": "Black Sand",
+      "Suede Upper": "Driftwood",
+      "Lining": "Polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight (Canvas)": "5.4oz (W8.5)",
+      "Weight (Suede)": "6.4oz (W8.5)",
+      "Care & Treatment": "Nikwax",
+      "Vegan": "Mist, Seafoam, Lily Pad & Black Sand",
+      "Non-Vegan": "Driftwood"
+    }
+  },
+  "womens-primal-3": {
+    "style_number": "womens-primal-3",
+    "dtc_title": "Women's Primal 3",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Super-soft microfiber + open-weave mesh (100% vegan)",
+      "Lining": "100% moisture-wicking polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "9.5mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8.6oz (Women's 11.5)",
+      "Feature": "Care & Treatment: Nikwax"
+    }
+  },
+  "mens-primal-3": {
+    "style_number": "mens-primal-3",
+    "dtc_title": "Men's Primal 3",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Super-soft microfiber + open-weave mesh (100% vegan)",
+      "Lining": "100% moisture-wicking polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "9.5mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8.6oz (Men's 10)",
+      "Feature": "Care & Treatment: Nikwax"
+    }
+  },
+  "womens-boulder-boot": {
+    "style_number": "womens-boulder-boot",
+    "dtc_title": "Women's Boulder Boot",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Vegan Upper": "1200 Denier Nylon",
+      "Non-Vegan Upper": "1200 Denier Nylon + Full Grain Leather",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "9 oz (Women's 8.5)",
+      "Vegan": "Black colorway only",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "mens-boulder-boot": {
+    "style_number": "mens-boulder-boot",
+    "dtc_title": "Men's Boulder Boot",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Vegan Upper": "1200 Denier Nylon",
+      "Non-Vegan Upper": "1200 Denier Nylon and Full-Grain Leather",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "9oz (Men's 10)",
+      "Vegan": "Black colorway only",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "womens-kourt-grip": {
+    "style_number": "womens-kourt-grip",
+    "dtc_title": "Women's Kourt Grip",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Feature": "Upper: Full-grain leather",
+      "Lining": "100% polyester",
+      "Outsole": "Full rubber grip outsole",
+      "Feature 2": "Insole: Minimal Cork Insole",
+      "Stack Height": "13mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.3oz (Men's 10)",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "mens-kourt-grip": {
+    "style_number": "mens-kourt-grip",
+    "dtc_title": "Men's Kourt Grip",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Feature": "Upper: Full-grain leather",
+      "Lining": "100% polyester",
+      "Outsole": "Full rubber grip outsole",
+      "Feature 2": "Insole: Minimal Cork Insole",
+      "Stack Height": "13mm",
+      "Drop": "Zero-Drop",
+      "Weight": "10.3oz (Men's 10)",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "womens-telluride-boot": {
+    "style_number": "womens-telluride-boot",
+    "dtc_title": "Women's Telluride Boot (Discontinued)",
+    "specs": {
+      "Waterproofing": "None",
+      "Tongue": "Gusseted",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Suede",
+      "Lining": "Faux fur ankle cuff",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "11mm",
+      "Drop": "Zero-Drop",
+      "Weight": "11.4oz (Women's 11.5)",
+      "Care & Treatment": "Otter Wax Suede Kit or Nikwax Suede Spray"
+    }
+  },
+  "mens-telluride-boot": {
+    "style_number": "mens-telluride-boot",
+    "dtc_title": "Men's Telluride Boot (Discontinued)",
+    "specs": {
+      "Waterproofing": "None",
+      "Tongue": "Gusseted",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Suede",
+      "Lining": "Faux fur ankle cuff",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "11mm",
+      "Drop": "Zero-Drop",
+      "Weight": "11.4oz (Men's 10)",
+      "Care & Treatment": "Otter Wax Suede Kit or Nikwax Suede Spray"
+    }
+  },
+  "womens-boulder-boot-grip-waterproof": {
+    "style_number": "womens-boulder-boot-grip-waterproof",
+    "dtc_title": "Women's Boulder Boot Grip Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Tongue Construction": "Gusseted",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Full-grain oiled leather",
+      "Lining": "Pig skin leather (cuff) with waterproof membrane",
+      "Outsole": "Full rubber grip outsole",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "13mm",
+      "Drop": "Zero-Drop",
+      "Weight": "14.1oz (Men's 10)",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "mens-boulder-boot-grip-waterproof": {
+    "style_number": "mens-boulder-boot-grip-waterproof",
+    "dtc_title": "Men's Boulder Boot Grip Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Tongue Construction": "Gusseted",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Full-grain oiled leather",
+      "Lining": "Pig skin leather (cuff) with waterproof membrane",
+      "Outsole": "Full rubber grip outsole",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "13mm",
+      "Drop": "Zero-Drop",
+      "Weight": "14.1oz (Men's 10)",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "womens-chukka": {
+    "style_number": "womens-chukka",
+    "dtc_title": "Women's Chukka Suede (Discontinued)",
+    "specs": {
+      "Last": "Lems WIDE Natural-Shape \u2122 Last",
+      "Upper": "1.6mm ultra-soft suede",
+      "Lining": "90% polyester + 10% spandex",
+      "Outsole": "9.0mm LemsRubber\u2122 (air-injection rubber)",
+      "Footbed": "3.5mm removable moisture wicking PU insole",
+      "Stack Height": "10.0mm (not including 3.0mm insole)",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "9.6oz/272g (size W8)",
+      "Care & Treatment": "Nikwax"
+    }
+  },
+  "mens-chukka": {
+    "style_number": "mens-chukka",
+    "dtc_title": "Men's Chukka Suede (Discontinued)",
+    "specs": {
+      "Last": "Lems WIDE Natural-Shape \u2122 Last",
+      "Upper": "1.6mm ultra-soft suede",
+      "Lining": "90% polyester + 10% spandex",
+      "Outsole": "9.0mm LemsRubber\u2122 (air-injection rubber)",
+      "Footbed": "3.5mm removable moisture wicking PU insole",
+      "Stack Height": "10.0mm (not including 3.0mm insole)",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "9.6oz/272g (size W8)",
+      "Care & Treatment": "Nikwax"
+    }
+  },
+  "womens-kourt": {
+    "style_number": "womens-kourt",
+    "dtc_title": "Women's Kourt",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Feature": "Upper: Full grain leather",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Feature 2": "Insole: Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8 oz (Men's 10)",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "mens-kourt": {
+    "style_number": "mens-kourt",
+    "dtc_title": "Men's Kourt",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Feature": "Upper: Full grain leather",
+      "Lining": "100% polyester",
+      "Feature 2": "Outsole: Injection Blown Rubber (IBR)",
+      "Feature 3": "Insole: Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8 oz (Men's 10)",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "womens-chillum-suede": {
+    "style_number": "womens-chillum-suede",
+    "dtc_title": "Women's Chillum Suede",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Suede",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8oz (Women's 8.5)",
+      "Vegan": "No"
+    }
+  },
+  "mens-chillum-suede": {
+    "style_number": "mens-chillum-suede",
+    "dtc_title": "Men's Chillum Suede",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Feature": "Upper: Suede",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Feature 2": "Insole: Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8 oz (Men's 10)",
+      "Vegan": "No"
+    }
+  },
+  "womens-primal-zen-suede": {
+    "style_number": "womens-primal-zen-suede",
+    "dtc_title": "Women's Primal Zen Suede",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Suede",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "11.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "6.8 oz (Women's 8)",
+      "Tongue": "Gusseted",
+      "Vegan": "No"
+    }
+  },
+  "mens-primal-zen-suede": {
+    "style_number": "mens-primal-zen-suede",
+    "dtc_title": "Men's Primal Zen Suede",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Suede",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "11.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8.2 oz (Men's 10)",
+      "Tongue": "Gusseted",
+      "Vegan": "No"
+    }
+  },
+  "womens-drifter-fur": {
+    "style_number": "womens-drifter-fur",
+    "dtc_title": "Women's Drifter Fur",
+    "specs": {
+      "Waterproofing": "None",
+      "Last": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Suede + wool",
+      "Lining": "Faux fur",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "6.9oz (Women's 11.5)"
+    }
+  },
+  "mens-drifter-fur": {
+    "style_number": "mens-drifter-fur",
+    "dtc_title": "Men's Drifter Fur",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Suede + wool",
+      "Lining": "Faux fur",
+      "Feature": "Outsole: Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "6.9oz (Men's 10)"
+    }
+  },
+  "injinji-trail-midweight-crew-toesocks": {
+    "style_number": "injinji-trail-midweight-crew-toesocks",
+    "dtc_title": "Injinji Trail Midweight Crew Toesock",
+    "specs": {
+      "Feature": "Arch support",
+      "Feature 2": "Blister prevention",
+      "Feature 3": "Moisture management",
+      "Feature 4": "Total foot utilization",
+      "Feature 5": "Mesh top",
+      "Feature 6": "Fiber Content: 39% CoolMax EcoMade\u00ae 58% Nylon 3% Lycra\u00ae"
+    }
+  },
+  "womens-boulder-summit-waterproof": {
+    "style_number": "womens-boulder-summit-waterproof",
+    "dtc_title": "Women's Boulder Summit Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Tongue": "Gusseted",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain oiled leather / Nylon",
+      "Lining": "Polyester with waterproof membrane",
+      "Outsole": "Rugged rubber outsole with 4mm lugs",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "16.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "14.8 oz (Women's 11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Nikwax Waterproofing Spray"
+    }
+  },
+  "mens-boulder-summit-waterproof": {
+    "style_number": "mens-boulder-summit-waterproof",
+    "dtc_title": "Men's Boulder Summit Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Tongue": "Gusseted",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain oiled leather / Nylon",
+      "Lining": "Polyester with waterproof membrane",
+      "Outsole": "Rugged rubber outsole with 4mm lugs",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "16.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "14.8 oz (Women's 11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Nikwax Waterproofing Spray"
+    }
+  },
+  "mens-chelsea-boot-waterproof": {
+    "style_number": "mens-chelsea-boot-waterproof",
+    "dtc_title": "Men's Chelsea Barefoot Boot Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain oiled leather",
+      "Lining": "Waterproof membrane",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "11.0mm (not including 3.5mm insole)",
+      "Drop": "Zero-Drop",
+      "Weight": "9.8oz (Men's 10)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "womens-chelsea-boot": {
+    "style_number": "womens-chelsea-boot",
+    "dtc_title": "Women's Chelsea Suede Barefoot Boot",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Suede & elastic",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "11.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "9.8oz (Women's 11.5)",
+      "Vegan": "No"
+    }
+  },
+  "womens-chelsea-boot-waterproof": {
+    "style_number": "womens-chelsea-boot-waterproof",
+    "dtc_title": "Women's Chelsea Barefoot Boot Waterproof",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Full-grain oiled leather",
+      "Lining": "Waterproof membrane",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "11.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "9.8oz (Men's 11.5)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "mens-primal-pursuit-mid-waterproof": {
+    "style_number": "mens-primal-pursuit-mid-waterproof",
+    "dtc_title": "Men's Primal Pursuit Mid Waterproof (Discontinued)",
+    "specs": {
+      "Last": "Lems WIDE Natural-Shape \u2122 Last (wide toe box)",
+      "Waterproofing": "100% - breathable waterproof membrane",
+      "Upper": "Suede & air mesh",
+      "Insole": "5.5mm Adventure Insole",
+      "Lining": "100% moisture-wicking polyester",
+      "Outsole": "All new Trail Traction outsole with 3.5mm lugs",
+      "Footbed": "Adventure Insole - 4.5 mm moisture wicking PU w/ firmer cushioning in heel for added protection + comfort",
+      "Stack Height": "14mm (5mm rubber outsole + 9mm EVA midsole)",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "11.8oz. (Men's 10)",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "womens-primal-pursuit-mid-waterproof": {
+    "style_number": "womens-primal-pursuit-mid-waterproof",
+    "dtc_title": "Women's Primal Pursuit Mid Waterproof (Discontinued)",
+    "specs": {
+      "Last": "Lems WIDE Natural-Shape \u2122 Last (wide toe box)",
+      "Waterproofing": "100% - breathable waterproof membrane",
+      "Upper": "Suede & air mesh",
+      "Insole": "5.5mm Adventure Insole",
+      "Lining": "100% moisture-wicking polyester",
+      "Outsole": "All new Trail Traction outsole with 3.5mm lugs",
+      "Footbed": "Adventure Insole - 4.5 mm moisture wicking PU w/ firmer cushioning in heel for added protection + comfort",
+      "Stack Height": "14mm (5mm rubber outsole + 9mm EVA midsole)",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "11.8oz. (Women's 11.5)",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "max-cork-insole": {
+    "style_number": "max-cork-insole",
+    "dtc_title": "Max Cork Insole - 5.5mm",
+    "specs": {
+      "Top Material": "Ultra-thin 0.8mm cork top layer",
+      "Base Material": "3.0mm PU under layer",
+      "Thickness (Toe/Forefoot/Heel)": "5.0mm/5.5mm/6.5mm"
+    }
+  },
+  "adventure-poly-insole": {
+    "style_number": "adventure-poly-insole",
+    "dtc_title": "Adventure Poly Insole - 5.5mm",
+    "specs": {
+      "Top Material": "Recycled polyester",
+      "Base Material": "Recycled PU yellow layer & plush red layer for added comfort",
+      "Thickness (Toe/Forefoot/Heel)": "3.0mm/5.5mm/6.5mm"
+    }
+  },
+  "womens-outlander-waterproof-boot": {
+    "style_number": "womens-outlander-waterproof-boot",
+    "dtc_title": "Women's Outlander Waterproof Boot",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Tongue": "Gusseted",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Nylon and leather",
+      "Lining": "Polyester with waterproof membrane",
+      "Outsole": "Rugged rubber outsole with 4mm lugs",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "16.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "14.7 oz (Women's 11.5)",
+      "Care & Treatment": "Nikwax Waterproofing Spray"
+    }
+  },
+  "mens-outlander-waterproof-boot": {
+    "style_number": "mens-outlander-waterproof-boot",
+    "dtc_title": "Men's Outlander Waterproof Boot",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Tongue": "Gusseted",
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Nylon and leather",
+      "Lining": "Polyester with waterproof membrane",
+      "Outsole": "Rugged rubber outsole with 4mm lugs",
+      "Insole": "Adventure Poly Insole",
+      "Stack Height": "16.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "14.7 oz (Men's 10)",
+      "Care & Treatment": "Nikwax Waterproofing Spray"
+    }
+  },
+  "womens-primal-zen": {
+    "style_number": "womens-primal-zen",
+    "dtc_title": "Women's Primal Zen",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Microfiber & air mesh (Frost & Night Sky colorways are made with a newly engineered mesh for maximum breathability)",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "11.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "6.8 oz (Women's 8)",
+      "Tongue": "Gusseted",
+      "Vegan": "Yes",
+      "Feature": "Care & Treatment: Nikwax"
+    }
+  },
+  "mens-primal-zen": {
+    "style_number": "mens-primal-zen",
+    "dtc_title": "Men's Primal Zen",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Microfiber & air mesh (Night Sky colorway is made with a newly engineered mesh for maximum breathability)",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "11.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8.2 oz (Men's 10)",
+      "Tongue": "Gusseted",
+      "Vegan": "Yes",
+      "Feature": "Care & Treatment: Nikwax"
+    }
+  },
+  "womens-drifter": {
+    "style_number": "womens-drifter",
+    "dtc_title": "Women's Drifter",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Polyester/cotton canvas + microfiber",
+      "Lining": "Polyester + breathable air mesh",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "6oz (Women's 8.5)",
+      "Additional Info": "Vegan friendly",
+      "Care & Treatment": "Nikwax"
+    }
+  },
+  "mens-drifter": {
+    "style_number": "mens-drifter",
+    "dtc_title": "Men's Drifter",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Polyester/cotton canvas + microfiber",
+      "Lining": "Polyester + breathable air mesh",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "6oz (Men's 10)",
+      "Additional Info": "Vegan friendly",
+      "Care & Treatment": "Nikwax"
+    }
+  },
+  "womens-chillum": {
+    "style_number": "womens-chillum",
+    "dtc_title": "Women's Chillum",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Feature": "Upper: Suede, polyester/cotton canvas + wool ( Blackjack uses vegan microfiber instead of suede)",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Feature 2": "Insole: Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8 oz (Women's 8.5)",
+      "Care & Treatment": "Nikwax"
+    }
+  },
+  "mens-chillum": {
+    "style_number": "mens-chillum",
+    "dtc_title": "Men's Chillum",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Feature": "Upper: Suede, polyester/cotton canvas + wool ( Blackjack uses vegan microfiber instead of suede)",
+      "Lining": "100% polyester",
+      "Feature 2": "Outsole: Injection Blown Rubber (IBR)",
+      "Feature 3": "Insole: Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8 oz (Men's 10)",
+      "Care & Treatment": "Nikwax"
+    }
+  },
+  "mens-trailhead-originals": {
+    "style_number": "mens-trailhead-originals",
+    "dtc_title": "Men's Trailhead Originals",
+    "specs": {
+      "Fit": "Lems MEDIUM Natural-Shape \u2122",
+      "Upper": "Microfiber and air mesh",
+      "Midsole": "EVA",
+      "Mountain-To-Town Outsole": "Full length rubber specifically engineered for both trail and pavement",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "17mm/21mm",
+      "Drop": "4.0mm",
+      "Weight": "11.7oz (Men's 10)",
+      "Vegan Upper": "Microfiber and air mesh (Moonlit Moss & Onyx)",
+      "Non-Vegan Upper": "Suede and air mesh (Mercury Sunset)"
+    }
+  },
+  "womens-boulder-boot-mid-leather": {
+    "style_number": "womens-boulder-boot-mid-leather",
+    "dtc_title": "Women's Boulder Boot Mid Leather (Discontinued)",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems Natural-Shape \u2122",
+      "Feature": "Upper: Full-grain oiled leather + polyester mesh",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Feature 2": "Insole: Ultra-thin 0.8mm cork top layer with 3.0mm PU under layer",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8 oz (Women's 11.5)",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "mens-boulder-boot-mid-leather": {
+    "style_number": "mens-boulder-boot-mid-leather",
+    "dtc_title": "Men's Boulder Boot Mid Leather (Discontinued)",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122 Last",
+      "Feature": "Upper: Full-grain oiled leather + polyester mesh",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Feature 2": "Insole: Ultra-thin 0.8mm cork top layer with 3.0mm PU under layer",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "8 oz (Men's 10)",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "womens-boulder-boot-mid-vegan": {
+    "style_number": "womens-boulder-boot-mid-vegan",
+    "dtc_title": "Women's Boulder Boot Mid Vegan (Discontinued)",
+    "specs": {
+      "Waterproofing": "None",
+      "Last": "Lems WIDE Natural-Shape \u2122 Last",
+      "Feature": "Upper: 1200 denier nylon + synthetic mesh",
+      "Lining": "100% polyester",
+      "Outsole": "9.0mm LemsRubber\u2122 (air-injection rubber)",
+      "Feature 2": "Insole: Ultra-thin 0.8mm cork top layer with 3.0mm PU under layer",
+      "Stack Height": "10.0mm",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "8 oz (Women's 11.5)",
+      "Additional Info": "Vegan friendly",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "mens-boulder-boot-mid-vegan": {
+    "style_number": "mens-boulder-boot-mid-vegan",
+    "dtc_title": "Men's Boulder Boot Mid Vegan (Discontinued)",
+    "specs": {
+      "Waterproofing": "None",
+      "Last": "Lems WIDE natural-Shape \u2122 Last",
+      "Feature": "Upper: 1200 denier nylon + synthetic mesh",
+      "Lining": "100% polyester",
+      "Outsole": "9.0mm LemsRubber\u2122 (air-injection rubber)",
+      "Feature 2": "Insole: Ultra-thin 0.8mm cork top layer with 3.0mm PU under layer",
+      "Stack Height": "10.0mm",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "8 oz (Men's 10)",
+      "Additional Info": "Vegan friendly",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "womens-chukka-canvas": {
+    "style_number": "womens-chukka-canvas",
+    "dtc_title": "Women's Chukka Canvas (Discontinued)",
+    "specs": {
+      "Last": "Lems WIDE Natural-Shape \u2122 Last",
+      "Upper": "100% organic cotton canvas",
+      "Lining": "100% recycled polyester",
+      "Outsole": "9.0mm LemsRubber\u2122 (air-injection rubber)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "9.62oz/272g (size W8)",
+      "Care & Treatment": "Nikwax"
+    }
+  },
+  "mens-chukka-canvas": {
+    "style_number": "mens-chukka-canvas",
+    "dtc_title": "Men's Chukka Canvas (Discontinued)",
+    "specs": {
+      "Last": "Lems WIDE Natural-Shape \u2122 Last",
+      "Upper": "100% organic cotton canvas",
+      "Lining": "100% recycled polyester",
+      "Outsole": "9.0mm LemsRubber\u2122 (air-injection rubber)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "10.2oz/289g (size M10)",
+      "Care & Treatment": "Nikwax"
+    }
+  },
+  "injinji-sport-original-weight-mini-crew-sock": {
+    "style_number": "injinji-sport-original-weight-mini-crew-sock",
+    "dtc_title": "Injinji Sport Original Weight Mini Crew Toesock",
+    "specs": {
+      "Feature": "Arch support",
+      "Feature 2": "Blister prevention",
+      "Feature 3": "Moisture management",
+      "Feature 4": "Total foot utilization",
+      "Feature 5": "Fiber content: 85% Coolmax/12% Nylon/3% Lycra"
+    }
+  },
+  "womens-waterproof-boulder-boot": {
+    "style_number": "womens-waterproof-boulder-boot",
+    "dtc_title": "Women's Waterproof Boulder Boot (Discontinued)",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Tongue Construction": "Gusseted",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Full-grain oiled leather",
+      "Lining": "Pig skin leather (cuff) with waterproof membrane",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "12.9oz (Women's size 7.5)",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "mens-waterproof-boulder-boot": {
+    "style_number": "mens-waterproof-boulder-boot",
+    "dtc_title": "Men's Waterproof Boulder Boot (Discontinued)",
+    "specs": {
+      "Waterproofing": "Yes",
+      "Tongue Construction": "Gusseted",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Full-grain oiled leather",
+      "Lining": "Pig skin leather (cuff) with waterproof membrane",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "12.9oz (Men's 9)",
+      "Care & Treatment": "Otter Wax Boot Wax or Otterwax Kit or Nikwax Waterproofing Spray"
+    }
+  },
+  "womens-mesa": {
+    "style_number": "womens-mesa",
+    "dtc_title": "Women's Mesa (Discontinued)",
+    "specs": {
+      "Last": "Lems MEDIUM Natural-Shape \u2122 Last",
+      "Upper": "Sock-like, stretchy knit construction with TPU frame overlay",
+      "Midsole": "EVA",
+      "Mountain-To-Town Outsole": "Full solid rubber specifically engineered for both trail and pavement",
+      "Insole": "Poly Insole",
+      "Stack Height": "15-19mm (Women )",
+      "Drop": "4mm",
+      "Weight": "8.4oz (Women)",
+      "Additional Info": "Vegan friendly"
+    }
+  },
+  "mens-mesa": {
+    "style_number": "mens-mesa",
+    "dtc_title": "Men's Mesa (Discontinued)",
+    "specs": {
+      "Last": "Lems MEDIUM Natural-Shape \u2122 Last",
+      "Upper": "Sock-like, stretchy knit construction with TPU frame overlay",
+      "Midsole": "EVA",
+      "Mountain-To-Town Outsole": "Full solid rubber specifically engineered for both trail and pavement",
+      "Insole": "Poly Insole",
+      "Stack Height": "16-20mm (Men)",
+      "Drop": "4mm",
+      "Weight": "9.8oz (Men)",
+      "Additional Info": "Vegan friendly"
+    }
+  },
+  "mens-trailhead-hiking-trail-shoe": {
+    "style_number": "mens-trailhead-hiking-trail-shoe",
+    "dtc_title": "Men's Trailhead",
+    "specs": {
+      "Fit": "Lems MEDIUM Natural-Shape \u2122",
+      "Midsole": "EVA",
+      "Mountain-To-Town Outsole": "Full length rubber specifically engineered for both trail and pavement",
+      "Insole": "Minimal Poly Insole",
+      "Stack Height": "17mm/21mm",
+      "Drop": "4.0mm",
+      "Weight": "11.7oz (Men's 10)",
+      "Vegan": "Cosmic Blue, Sequoia, Stormy Night, Sage, Mercury Sunset",
+      "Additional Info": "Sahara comes with 2 different lace colors (brown & green)"
+    }
+  },
+  "injinji-lightweight-no-show-toesocks": {
+    "style_number": "injinji-lightweight-no-show-toesocks",
+    "dtc_title": "Injinji Lightweight No Show Toesock",
+    "specs": {
+      "Feature": "Natural toe splay",
+      "Feature 2": "Blister prevention",
+      "Feature 3": "Superior moisture management",
+      "Feature 4": "Arch support",
+      "Feature 5": "200 needle count",
+      "Feature 6": "True L/R anatomical secure fit",
+      "Feature 7": "Better gripping and balance inside the shoe",
+      "Feature 8": "Toe mobility allowing for stronger, healthier feet",
+      "Feature 9": "Fiber Content: 28% Coolmax / 67% Nylon / 5% Lycra\u2122"
+    }
+  },
+  "womens-boulder-boot-leather": {
+    "style_number": "womens-boulder-boot-leather",
+    "dtc_title": "Women's Boulder Boot Leather (Discontinued)",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Full-grain leather",
+      "Lining": "100% polyester",
+      "Feature": "Outsole: Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "9oz (Women's 8.5)",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "mens-boulder-boot-leather": {
+    "style_number": "mens-boulder-boot-leather",
+    "dtc_title": "Men's Boulder Boot Leather (Discontinued)",
+    "specs": {
+      "Waterproofing": "None",
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Full-grain leather",
+      "Lining": "100% polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "9oz (Men's 10)",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "mens-nine2five": {
+    "style_number": "mens-nine2five",
+    "dtc_title": "Men's Nine2Five V2",
+    "specs": {
+      "Fit": "Lems WIDE Natural-Shape \u2122",
+      "Upper": "Full-grain leather & microfiber",
+      "Lining": "Soft leather",
+      "Feature": "Outsole: Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "10.0mm",
+      "Drop": "Zero-Drop",
+      "Weight": "9.6oz (Men's 10)",
+      "Vegan": "No",
+      "Care & Treatment": "Otter Wax or Nikwax"
+    }
+  },
+  "womens-primal-2": {
+    "style_number": "womens-primal-2",
+    "dtc_title": "Women's Primal 2 (Discontinued)",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Super-soft microfiber + open-weave mesh (100% vegan)",
+      "Lining": "100% moisture-wicking polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "9.0mm",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "6.9oz (Women's 11.5)"
+    }
+  },
+  "mens-primal-2": {
+    "style_number": "mens-primal-2",
+    "dtc_title": "Men's Primal 2 (Discontinued)",
+    "specs": {
+      "Fit": "Lems WIDEST Natural-Shape \u2122",
+      "Upper": "Super-soft microfiber + open-weave mesh (100% vegan)",
+      "Lining": "100% moisture-wicking polyester",
+      "Outsole": "Injection Blown Rubber (IBR)",
+      "Insole": "Minimal Cork Insole",
+      "Stack Height": "9.0mm",
+      "Drop": "0.0mm ( Zero-Drop )",
+      "Weight": "6.9oz (Men's 10)"
+    }
+  }
+}

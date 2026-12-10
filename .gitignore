@@ -1,0 +1,16 @@
+# Local work and outputs (not part of the tool)
+scratchpad/
+output/
+archive/
+inbox/
+logs/
+__pycache__/
+*.pyc
+# Claude Code local settings
+.claude/settings.local.json
+# Secrets
+.env
+*.env
+*token*
+*secret*
+*credential*
